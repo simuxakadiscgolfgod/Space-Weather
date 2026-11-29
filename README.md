@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Fri, 27 Nov 2026 05:05:00 +0000
-**Title of the image:** The Moon Watchers
-**Description for the image:** <strong>Explanation:</strong> <a href="https://www.instagram.com/marcella_giulia_pace/reel/DgIka7aRZzJ/">On November 24</a>, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its <a href="https://science.nasa.gov/image-article/apod-2026-january-3-full-moonlight/">full phase</a>. Known to some as a Beaver Moon, <a href="https://earthsky.org/moon-phases/november-full-moon/">November's Full Moon</a> was also near perigee, the closest point in its elliptical orbit around planet Earth. That made it one of the biggest and brightest Full Moons, also known as <a href="https://science.nasa.gov/moon/supermoons/">a supermoon</a>. In fact, November's Full Moon was the first in a series of four consecutive Full Moons near perigee. So your next chance to watch a supermoon rise will be when the <a href="https://science.nasa.gov/image-article/apod-2023-december-30-the-persistence-of-moonlight/">Cold Moon</a> rises on December 23.<br><br><strong>Tomorrow's picture: </strong>remember where you parked
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/
+**Date image released:** Sun, 29 Nov 2026 05:05:00 +0000
+**Title of the image:** Barnard 68: Dark Molecular Cloud
+**Description for the image:** <strong>Explanation:</strong> Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark <a href="https://en.wikipedia.org/wiki/Molecule">molecular</a> cloud. Here, a high concentration of <a href="https://science.nasa.gov/image-article/apod-2003-july-6-fractal-interstellar-dust-up-close/">dust</a> and <a href="https://science.nasa.gov/image-article/apod-1997-april-30-milky-way-molecule-map/">molecular gas</a> absorbs practically all the <a href="https://science.nasa.gov/ems/09_visiblelight">visible light</a> emitted from background stars. The eerily dark surroundings help make the interiors of <a href="https://youtu.be/YbdwTwB8jtc">molecular clouds</a> some of the coldest and most <a href="https://lh5.ggpht.com/__zoKJ77EvEc/TUunWxcWVlI/AAAAAAAAKyc/JW7UNzSdeS4/house-ellidaey5%5B2%5D.jpg">isolated place</a>s in the universe. One of the most notable of these <a href="https://en.wikipedia.org/wiki/Dark_nebula">dark absorption nebulae</a> is a cloud toward the constellation of the Snake Carrier (<a href="https://en.wikipedia.org/wiki/Ophiuchus">Ophiuchus</a>) known as <a href="https://en.wikipedia.org/wiki/Barnard_68">Barnard 68</a>, <a href="https://www.eso.org/public/news/eso0102/">pictured here</a>. That no stars are visible in the center indicates that <a href="https://en.wikipedia.org/wiki/Edward_Emerson_Barnard">Barnard</a> 68 is relatively nearby, with measurements placing it about 500 light-years away and half a <a href="http://starchild.gsfc.nasa.gov/docs/StarChild/questions/question19.html">light-year</a> across. It is <a href="https://i.ytimg.com/vi/9uuqXXT7VYo/hqdefault.jpg">not known</a> exactly how <a href="https://en.wikipedia.org/wiki/Molecular_cloud">molecular cloud</a>s like <a href="https://www.eso.org/public/videos/eso9934a/">Barnard 68</a> form, but it is known that these clouds are themselves <a href="https://science.nasa.gov/image-article/apod-2024-october-22-m16-pillars-of-star-creation/">likely places</a> for <a href="https://science.nasa.gov/universe/stars/">new stars to form</a>. In fact, <a href="https://scixplorer.org/abs/2009ApJ...695.1308B/abstract">Barnard 68</a> itself has <a href="http://www.universetoday.com/2009/06/09/astronomers-predict-birth-of-a-new-star/">been found</a> likely to collapse and form a new star system. It is possible to <a href="http://www.eso.org/public/news/eso9934/">look right through</a> the cloud in <a href="https://science.nasa.gov/ems/07_infraredwaves">infrared</a> light.<br><br><strong>Tomorrow's Picture:</strong> open space
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,39 +49,38 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Nov 27 1230 UTC
+:Issued: 2026 Nov 29 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
-Scale levels).
-The greatest expected 3 hr Kp for Nov 27-Nov 29 2026 is 4.67 (NOAA Scale
+The greatest observed 3 hr Kp over the past 24 hours was 5 (NOAA Scale
 G1).
+The greatest expected 3 hr Kp for Nov 29-Dec 01 2026 is 3.67 (below NOAA
+Scale levels).
 
-NOAA Kp index breakdown Nov 27-Nov 29 2026
+NOAA Kp index breakdown Nov 29-Dec 01 2026
 
-             Nov 27       Nov 28       Nov 29
-00-03UT       2.00         3.67         2.67         
-03-06UT       1.00         3.33         2.00         
-06-09UT       0.33         3.00         2.33         
-09-12UT       4.00         3.00         2.33         
-12-15UT       3.67         2.33         2.00         
-15-18UT       4.67 (G1)    3.00         2.00         
-18-21UT       2.67         3.33         2.00         
-21-00UT       3.67         3.33         2.00         
+             Nov 29       Nov 30       Dec 01
+00-03UT       3.00         3.00         1.67         
+03-06UT       3.67         2.67         1.67         
+06-09UT       2.33         2.67         1.67         
+09-12UT       2.00         1.67         1.33         
+12-15UT       3.67         1.33         1.33         
+15-18UT       2.33         0.67         0.67         
+18-21UT       2.33         0.67         0.67         
+21-00UT       2.00         1.67         1.33         
 
-Rationale: G1 (Minor) geomagnetic storms are likely on 27 Nov due to
-anticipated coronal hole influence.
+Rationale: No G1 (Minor) or greater geomagnetic storms are expected.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Nov 27-Nov 29 2026
+Solar Radiation Storm Forecast for Nov 29-Dec 01 2026
 
-              Nov 27  Nov 28  Nov 29
+              Nov 29  Nov 30  Dec 01
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,10 +91,10 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Nov 27-Nov 29 2026
+Radio Blackout Forecast for Nov 29-Dec 01 2026
 
-              Nov 27        Nov 28        Nov 29
-R1-R2            1%            1%            1%
+              Nov 29        Nov 30        Dec 01
+R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected. No
