@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Mon, 30 Nov 2026 05:05:00 +0000
-**Title of the image:** Supermoon Before Star Cluster
-**Description for the image:** <strong>Explanation:</strong> Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of <a href="https://science.nasa.gov/moon/">our Moon</a> takes it nearly in front of the famous <a href="https://science.nasa.gov/image-article/apod-2026-february-23-pleiades-the-seven-sisters-star-cluster/">Pleiades star cluster</a>, which is far in the distance. The technical term for the event is a <a href="https://en.wikipedia.org/wiki/Conjunction_(astronomy)">conjunction</a>, and the Moon is famous for its passings <a href="https://science.nasa.gov/image-article/apod-2025-april-8-moon-visits-sister-stars/">near</a> <a href="https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/">all</a> <a href="https://science.nasa.gov/image-article/apod-2025-january-15-wolf-moon-engulfs-mars/">planets</a> and several well-known <a href="https://science.nasa.gov/image-article/apod-2017-may-5-the-bulls-eye-and-the-young-moon/">bright stars</a>. The Moon's tilted and <a href="https://en.wikipedia.org/wiki/Lunar_precession">precessing orbit</a> makes occultations -- when it passes directly in front of part of the <a href="https://science.nasa.gov/image-article/apod-2024-september-29-seven-dusty-sisters/">Seven Sisters star cluster</a> -- bunchy, with the current epoch <a href="https://skyandtelescope.org/astronomy-news/observing-news/watch-the-moon-occult-the-pleiades-spica-too/">starting in 2023</a> and continuing monthly until 2029. After that, though, the next occultation <a href="https://media1.tenor.com/m/vB-w7iKKQsMAAAAC/ohno.gif">won't occur</a> until 2042. Taken from <a href="https://youtu.be/41Pa82bjHR0">Dhaka</a>, <a href="https://en.wikipedia.org/wiki/Bangladesh">Bangladesh</a>, last week, the <a href="https://www.instagram.com/p/DgNXfh7EumI/">featured image</a> is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's <a href="https://science.nasa.gov/image-article/apod-2021-april-6-mars-and-the-pleiades-beyond-vinegar-hill/">iconic blue glow</a>. The full Moon captured, known in some cultures as a <a href="https://www.mentalfloss.com/culture/folklore-mythology/spiritual-meaning-beaver-moon">Beaver Moon</a>, was slightly closer than usual, causing its larger-than-usual appearance known as a <a href="https://science.nasa.gov/moon/supermoons/">supermoon</a>.<br><br><strong>Tomorrow's picture:</strong> open space
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/
+**Date image released:** Tue, 01 Dec 2026 05:05:00 +0000
+**Title of the image:** Asteroids Didymos and Dimorphos After Impact
+**Description for the image:** <strong>Explanation:</strong> What happens to a small asteroid if you crash something into it? That is what <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/dart/">DART mission</a> found out in 2022 when visiting the asteroid pair of <a href="https://science.nasa.gov/solar-system/asteroids/didymos/">Didymos</a> and its target moonlet <a href="https://science.nasa.gov/image-article/apod-2022-september-27-dart-impact-on-asteroid-dimorphos/">Dimorphos</a>. The goal was <a href="https://science.nasa.gov/planetary-defense/">planetary defense</a> -- to see if a potentially <a href="https://cneos.jpl.nasa.gov/about/neo_groups.html">hazardous asteroid</a> could be effectively deflected. Humanity learned that, indeed, <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-earth-032524-125929">sometimes it can</a>. To find out more details of what happened, though, <a href="https://esa.int/">ESA</a> launched the <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview">Hera mission</a>, which arrived in late October to image the <a href="https://science.nasa.gov/image-article/apod-2023-november-4-dinkinesh-moonrise/">asteroid pair</a>. In the <a href="https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible">featured Hera image</a>, the larger <a href="https://en.wikipedia.org/wiki/65803_Didymos">Didymos</a> looks just like it used to -- but <a href="https://science.nasa.gov/image-article/apod/apod-2025-july-28-collision-at-asteroid-dimorphos/">impacted Dimorphos</a>, on the upper left, does not. Close inspection shows that smaller <a href="https://en.wikipedia.org/wiki/Dimorphos">Dimorphos</a> now has a new <a href="https://science.nasa.gov/image-article/apod-2021-june-18-devil-horns-from-a-ring-of-fire/">flattened</a> region roughly the size of a stadium. This region will be closely studied to see how <a href="https://unsplash.com/photos/a-statue-of-a-cat-sits-atop-a-globe-Dj63VRk2SLM">future Earth-defense</a> impactors might be even better designed.<br><br><strong>Tomorrow's picture: </strong>a bell
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,56 +49,57 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Nov 30 1230 UTC
+:Issued: 2026 Dec 02 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Nov 30-Dec 02 2026 is 2.00 (below NOAA
-Scale levels).
+The greatest expected 3 hr Kp for Dec 02-Dec 04 2026 is 5.00 (NOAA Scale
+G1).
 
-NOAA Kp index breakdown Nov 30-Dec 02 2026
+NOAA Kp index breakdown Dec 02-Dec 04 2026
 
-             Nov 30       Dec 01       Dec 02
-00-03UT       1.00         1.67         1.67         
-03-06UT       2.00         1.67         1.33         
-06-09UT       1.33         1.67         1.33         
-09-12UT       1.33         1.33         1.33         
-12-15UT       1.00         1.33         1.33         
-15-18UT       2.00         0.67         1.33         
-18-21UT       1.33         0.67         1.67         
-21-00UT       2.00         1.33         1.67         
+             Dec 02       Dec 03       Dec 04
+00-03UT       1.67         2.33         4.67 (G1)    
+03-06UT       1.33         2.00         5.00 (G1)    
+06-09UT       1.33         1.67         3.67         
+09-12UT       1.33         1.33         3.33         
+12-15UT       1.33         1.67         3.00         
+15-18UT       1.33         2.00         3.00         
+18-21UT       1.67         1.67         3.33         
+21-00UT       1.67         3.33         3.67         
 
-Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
-significant transient or recurrent solar wind features are forecast.
+Rationale: Isolated periods of G1 (Minor) geomagnetic storms are
+expected on 04 Dec due to the anticipated onset of a negative polarity
+coronal hole high speed stream.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Nov 30-Dec 02 2026
+Solar Radiation Storm Forecast for Dec 02-Dec 04 2026
 
-              Nov 30  Dec 01  Dec 02
+              Dec 02  Dec 03  Dec 04
 S1 or greater    1%      1%      1%
 
-Rationale: No S1 (Minor) or greater solar radiation storms are expected.
-No significant active region activity favorable for radiation storm
-production is forecast.
+Rationale: No S1 (Minor) or greater solar radiation storms are expected
+through 04 Dec. No significant active region activity favorable for
+radiation storm production is forecast.
 
 C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Nov 30-Dec 02 2026
+Radio Blackout Forecast for Dec 02-Dec 04 2026
 
-              Nov 30        Dec 01        Dec 02
+              Dec 02        Dec 03        Dec 04
 R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected. No
-significant active region flare activity is forecast.
+Rationale: No R1 (Minor) or greater radio blackouts are expected through
+04 Dec. No significant active region flare activity is forecast.
 
 ```
