@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Tue, 01 Dec 2026 05:05:00 +0000
-**Title of the image:** Asteroids Didymos and Dimorphos After Impact
-**Description for the image:** <strong>Explanation:</strong> What happens to a small asteroid if you crash something into it? That is what <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/dart/">DART mission</a> found out in 2022 when visiting the asteroid pair of <a href="https://science.nasa.gov/solar-system/asteroids/didymos/">Didymos</a> and its target moonlet <a href="https://science.nasa.gov/image-article/apod-2022-september-27-dart-impact-on-asteroid-dimorphos/">Dimorphos</a>. The goal was <a href="https://science.nasa.gov/planetary-defense/">planetary defense</a> -- to see if a potentially <a href="https://cneos.jpl.nasa.gov/about/neo_groups.html">hazardous asteroid</a> could be effectively deflected. Humanity learned that, indeed, <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-earth-032524-125929">sometimes it can</a>. To find out more details of what happened, though, <a href="https://esa.int/">ESA</a> launched the <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview">Hera mission</a>, which arrived in late October to image the <a href="https://science.nasa.gov/image-article/apod-2023-november-4-dinkinesh-moonrise/">asteroid pair</a>. In the <a href="https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible">featured Hera image</a>, the larger <a href="https://en.wikipedia.org/wiki/65803_Didymos">Didymos</a> looks just like it used to -- but <a href="https://science.nasa.gov/image-article/apod/apod-2025-july-28-collision-at-asteroid-dimorphos/">impacted Dimorphos</a>, on the upper left, does not. Close inspection shows that smaller <a href="https://en.wikipedia.org/wiki/Dimorphos">Dimorphos</a> now has a new <a href="https://science.nasa.gov/image-article/apod-2021-june-18-devil-horns-from-a-ring-of-fire/">flattened</a> region roughly the size of a stadium. This region will be closely studied to see how <a href="https://unsplash.com/photos/a-statue-of-a-cat-sits-atop-a-globe-Dj63VRk2SLM">future Earth-defense</a> impactors might be even better designed.<br><br><strong>Tomorrow's picture: </strong>a bell
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/
+**Date image released:** Thu, 03 Dec 2026 05:05:00 +0000
+**Title of the image:** The Dragon's Egg
+**Description for the image:** <strong>Explanation:</strong> <a href="https://en.wikipedia.org/wiki/Here_be_dragons">Here there be dragons</a>? There are no actual dragons in space, but the <a href="https://starman.blog/gallery/nebulae/ngc-6164-the-dragons-egg-nebula-in-ara/">featured image</a> shows a beautiful <a href="https://science.nasa.gov/universe/stories/quick-reads/decoding-nebulae/">emission nebula</a> called the <a href="https://science.nasa.gov/image-article/apod-2025-april-24-ngc-6164-a-dragons-egg/">Dragon's Egg</a>. It earned this name due to its shape and closeness to another striking nebula known as the <a href="https://science.nasa.gov/image-article/apod-2026-july-7-ngc-6188-dragons-of-ara/">Dragons of Ara</a>. What we see as the "<a href="https://science.nasa.gov/image-article/apod-2024-april-24-dragons-egg-bipolar-emission-nebula/">egg</a>" is gas that was ejected from the central star and is <a href="https://www.cfa.harvard.edu/news/understanding-ionized-gas">ionized</a> by its radiation. This seemingly <a href="https://en.wikipedia.org/wiki/HD_148937">central star</a> is still the object of active studies. It is a binary of two massive <a href="https://en.wikipedia.org/wiki/O-type_star">O-type</a> <a href="https://science.nasa.gov/universe/stars/types/">stars</a>, possibly the result of an <a href="https://www.science.org/doi/10.1126/science.adg7700">earlier merger in a triple star system</a>. They orbit each other so <a href="https://images.unsplash.com/photo-1765203219283-045dcac3a7df">closely</a> that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using <a href="https://en.wikipedia.org/wiki/Binary_star#Spectroscopic_binaries">spectroscopy</a> allows us to tell them apart. In some East Asian stories, <a href="https://studycli.org/chinese-culture/chinese-dragons/">dragons</a> protect treasures of wisdom instead of <a href="https://science.nasa.gov/image-article/apod-2026-september-14-where-your-elements-came-from/">gold</a>. The Dragon's Egg is helping us to improve our knowledge of the fates and properties of massive stars.<br><br><strong>Tomorrow's picture:</strong> what's next?
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,57 +49,57 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 02 0030 UTC
+:Issued: 2026 Dec 03 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 02-Dec 04 2026 is 5.00 (NOAA Scale
+The greatest expected 3 hr Kp for Dec 03-Dec 05 2026 is 5.00 (NOAA Scale
 G1).
 
-NOAA Kp index breakdown Dec 02-Dec 04 2026
+NOAA Kp index breakdown Dec 03-Dec 05 2026
 
-             Dec 02       Dec 03       Dec 04
-00-03UT       1.67         2.33         4.67 (G1)    
-03-06UT       1.33         2.00         5.00 (G1)    
-06-09UT       1.33         1.67         3.67         
-09-12UT       1.33         1.33         3.33         
-12-15UT       1.33         1.67         3.00         
-15-18UT       1.33         2.00         3.00         
-18-21UT       1.67         1.67         3.33         
-21-00UT       1.67         3.33         3.67         
+             Dec 03       Dec 04       Dec 05
+00-03UT       2.33         4.67 (G1)    4.67 (G1)    
+03-06UT       2.00         5.00 (G1)    3.33         
+06-09UT       1.67         3.67         3.33         
+09-12UT       1.33         3.33         3.33         
+12-15UT       1.67         3.00         3.33         
+15-18UT       2.00         3.00         3.33         
+18-21UT       1.67         3.33         3.67         
+21-00UT       3.33         3.67         3.67         
 
 Rationale: Isolated periods of G1 (Minor) geomagnetic storms are
-expected on 04 Dec due to the anticipated onset of a negative polarity
-coronal hole high speed stream.
+expected on 04-05 Dec as a negative polarity coronal hole high speed
+stream becomes geo-effective.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 02-Dec 04 2026
+Solar Radiation Storm Forecast for Dec 03-Dec 05 2026
 
-              Dec 02  Dec 03  Dec 04
+              Dec 03  Dec 04  Dec 05
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected
-through 04 Dec. No significant active region activity favorable for
-radiation storm production is forecast.
+through 05 Dec.
 
 C. NOAA Radio Blackout Activity and Forecast
 
-No radio blackouts were observed over the past 24 hours.
+Radio blackouts reaching the R1 levels were observed over the past 24
+hours. The largest was at 02/1508Z UTC.
 
-Radio Blackout Forecast for Dec 02-Dec 04 2026
+Radio Blackout Forecast for Dec 03-Dec 05 2026
 
-              Dec 02        Dec 03        Dec 04
-R1-R2            5%            5%            5%
-R3 or greater    1%            1%            1%
+              Dec 03        Dec 04        Dec 05
+R1-R2           25%           25%           25%
+R3 or greater    5%            5%            5%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected through
-04 Dec. No significant active region flare activity is forecast.
+Rationale: There is a chance for R1 (Minor) radio blackouts are expected
+through 05 Dec.
 
 ```
