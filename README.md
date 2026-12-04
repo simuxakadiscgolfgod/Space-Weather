@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Thu, 03 Dec 2026 05:05:00 +0000
-**Title of the image:** The Dragon's Egg
-**Description for the image:** <strong>Explanation:</strong> <a href="https://en.wikipedia.org/wiki/Here_be_dragons">Here there be dragons</a>? There are no actual dragons in space, but the <a href="https://starman.blog/gallery/nebulae/ngc-6164-the-dragons-egg-nebula-in-ara/">featured image</a> shows a beautiful <a href="https://science.nasa.gov/universe/stories/quick-reads/decoding-nebulae/">emission nebula</a> called the <a href="https://science.nasa.gov/image-article/apod-2025-april-24-ngc-6164-a-dragons-egg/">Dragon's Egg</a>. It earned this name due to its shape and closeness to another striking nebula known as the <a href="https://science.nasa.gov/image-article/apod-2026-july-7-ngc-6188-dragons-of-ara/">Dragons of Ara</a>. What we see as the "<a href="https://science.nasa.gov/image-article/apod-2024-april-24-dragons-egg-bipolar-emission-nebula/">egg</a>" is gas that was ejected from the central star and is <a href="https://www.cfa.harvard.edu/news/understanding-ionized-gas">ionized</a> by its radiation. This seemingly <a href="https://en.wikipedia.org/wiki/HD_148937">central star</a> is still the object of active studies. It is a binary of two massive <a href="https://en.wikipedia.org/wiki/O-type_star">O-type</a> <a href="https://science.nasa.gov/universe/stars/types/">stars</a>, possibly the result of an <a href="https://www.science.org/doi/10.1126/science.adg7700">earlier merger in a triple star system</a>. They orbit each other so <a href="https://images.unsplash.com/photo-1765203219283-045dcac3a7df">closely</a> that they can't be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using <a href="https://en.wikipedia.org/wiki/Binary_star#Spectroscopic_binaries">spectroscopy</a> allows us to tell them apart. In some East Asian stories, <a href="https://studycli.org/chinese-culture/chinese-dragons/">dragons</a> protect treasures of wisdom instead of <a href="https://science.nasa.gov/image-article/apod-2026-september-14-where-your-elements-came-from/">gold</a>. The Dragon's Egg is helping us to improve our knowledge of the fates and properties of massive stars.<br><br><strong>Tomorrow's picture:</strong> what's next?
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/
+**Date image released:** Fri, 04 Dec 2026 05:05:00 +0000
+**Title of the image:** Northern Mercury from BepiColombo
+**Description for the image:** <strong>Explanation:</strong> <a href="https://www.esa.int/media/mercury-s-shadowy-north-pole-revealed-by-m-cam-1">Mercury's shadowy north polar region</a> is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/top-three-images-from-bepicolombo-s-sixth-mercury-flyby">its sixth flyby</a> of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near <a href="https://science.nasa.gov/image-article/apod-2012-december-1-northern-mercury/">Mercury's north pole itself</a>, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet <a href="https://science.nasa.gov/mercury/">closest to the Sun</a>! On November 21, after an 8 year journey through the inner Solar System, <a href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge">the BepiColombo spacecraft</a> achieved orbit around Mercury. That makes it only the second <a href="https://science.nasa.gov/image-article/apod-2026-june-13-interplanetary-earth/">spacecraft from Earth</a> to do so, following the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER mission</a> that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the <a href="https://www.smithsonianmag.com/science-nature/the-seven-most-amazing-discoveries-weve-made-by-exploring-mercury-180984109/">still enigmatic</a> world, ESA's <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-planetary-orbiter">Mercury Planetary Orbiter</a> and JAXA's <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-magnetospheric-orbiter-mio">Mercury Magnetospheric Orbiter</a>.<br><br><strong>Tomorrow's picture:</strong> MESSENGER's First Day
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,57 +49,56 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 03 0030 UTC
+:Issued: 2026 Dec 04 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 03-Dec 05 2026 is 5.00 (NOAA Scale
+The greatest expected 3 hr Kp for Dec 04-Dec 06 2026 is 4.67 (NOAA Scale
 G1).
 
-NOAA Kp index breakdown Dec 03-Dec 05 2026
+NOAA Kp index breakdown Dec 04-Dec 06 2026
 
-             Dec 03       Dec 04       Dec 05
-00-03UT       2.33         4.67 (G1)    4.67 (G1)    
-03-06UT       2.00         5.00 (G1)    3.33         
-06-09UT       1.67         3.67         3.33         
-09-12UT       1.33         3.33         3.33         
-12-15UT       1.67         3.00         3.33         
-15-18UT       2.00         3.00         3.33         
-18-21UT       1.67         3.33         3.67         
-21-00UT       3.33         3.67         3.67         
+             Dec 04       Dec 05       Dec 06
+00-03UT       2.33         3.67         3.67         
+03-06UT       3.33         4.67 (G1)    3.67         
+06-09UT       3.33         3.67         3.00         
+09-12UT       2.33         3.33         2.67         
+12-15UT       3.00         3.33         2.67         
+15-18UT       3.00         2.67         2.00         
+18-21UT       4.00         3.67         2.67         
+21-00UT       4.67 (G1)    3.67         3.00         
 
-Rationale: Isolated periods of G1 (Minor) geomagnetic storms are
-expected on 04-05 Dec as a negative polarity coronal hole high speed
-stream becomes geo-effective.
+Rationale: G1 (Minor) geomagnetic storms are likely over 04-05 Dec due
+to influence from a negative polarity coronal hole.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 03-Dec 05 2026
+Solar Radiation Storm Forecast for Dec 04-Dec 06 2026
 
-              Dec 03  Dec 04  Dec 05
+              Dec 04  Dec 05  Dec 06
 S1 or greater    1%      1%      1%
 
-Rationale: No S1 (Minor) or greater solar radiation storms are expected
-through 05 Dec.
+Rationale: No S1 (Minor) or greater solar radiation storms are expected.
+No significant active region activity favorable for radiation storm
+production is forecast.
 
 C. NOAA Radio Blackout Activity and Forecast
 
-Radio blackouts reaching the R1 levels were observed over the past 24
-hours. The largest was at 02/1508Z UTC.
+No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 03-Dec 05 2026
+Radio Blackout Forecast for Dec 04-Dec 06 2026
 
-              Dec 03        Dec 04        Dec 05
+              Dec 04        Dec 05        Dec 06
 R1-R2           25%           25%           25%
 R3 or greater    5%            5%            5%
 
-Rationale: There is a chance for R1 (Minor) radio blackouts are expected
-through 05 Dec.
+Rationale: There exists a chance for R1-R2 (Minor-Moderate) radio
+blackouts over 04-06 Dec.
 
 ```
