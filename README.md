@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Fri, 04 Dec 2026 05:05:00 +0000
-**Title of the image:** Northern Mercury from BepiColombo
-**Description for the image:** <strong>Explanation:</strong> <a href="https://www.esa.int/media/mercury-s-shadowy-north-pole-revealed-by-m-cam-1">Mercury's shadowy north polar region</a> is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/top-three-images-from-bepicolombo-s-sixth-mercury-flyby">its sixth flyby</a> of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near <a href="https://science.nasa.gov/image-article/apod-2012-december-1-northern-mercury/">Mercury's north pole itself</a>, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet <a href="https://science.nasa.gov/mercury/">closest to the Sun</a>! On November 21, after an 8 year journey through the inner Solar System, <a href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge">the BepiColombo spacecraft</a> achieved orbit around Mercury. That makes it only the second <a href="https://science.nasa.gov/image-article/apod-2026-june-13-interplanetary-earth/">spacecraft from Earth</a> to do so, following the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER mission</a> that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the <a href="https://www.smithsonianmag.com/science-nature/the-seven-most-amazing-discoveries-weve-made-by-exploring-mercury-180984109/">still enigmatic</a> world, ESA's <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-planetary-orbiter">Mercury Planetary Orbiter</a> and JAXA's <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-magnetospheric-orbiter-mio">Mercury Magnetospheric Orbiter</a>.<br><br><strong>Tomorrow's picture:</strong> MESSENGER's First Day
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/
+**Date image released:** Sat, 05 Dec 2026 05:05:00 +0000
+**Title of the image:** MESSENGER's First Day
+**Description for the image:** <strong>Explanation:</strong> One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. <a href="https://www.universetoday.com/articles/length-of-day-on-mercury">On Mercury a solar day</a> is about 176 Earth days long and <a href="https://gazette.jhu.edu/2011/04/11/messenger-kicks-off-yearlong-campaign-of-mercury-science/">beginning in April 2011</a>, during its first Mercury solar day in orbit, the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER spacecraft</a> imaged nearly the entire surface of the <a href="https://science.nasa.gov/solar-system/planets/">innermost planet</a>.   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands <a href="https://science.nasa.gov/photojournal/galleries/pj-mercury/">of images</a> made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude <a href="https://en.wikipedia.org/wiki/Hun_Kal_%28crater%29">meridian</a>. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was <a href="https://science.nasa.gov/image-article/apod-2025-may-1-messenger-s-last-day-on-mercury/">targeted to impact</a> the surface on April 30, 2015. That marked the end of the first Mercury orbiter's <a href="https://messenger.jhuapl.edu/">pioneering exploration</a> of the rocky terrestrial world.<br><br><strong>Tomorrow's picture: </strong>Sunday's Childe
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,39 +49,39 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 04 1230 UTC
+:Issued: 2026 Dec 05 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 04-Dec 06 2026 is 4.67 (NOAA Scale
+The greatest expected 3 hr Kp for Dec 05-Dec 07 2026 is 4.67 (NOAA Scale
 G1).
 
-NOAA Kp index breakdown Dec 04-Dec 06 2026
+NOAA Kp index breakdown Dec 05-Dec 07 2026
 
-             Dec 04       Dec 05       Dec 06
-00-03UT       2.33         3.67         3.67         
-03-06UT       3.33         4.67 (G1)    3.67         
-06-09UT       3.33         3.67         3.00         
-09-12UT       2.33         3.33         2.67         
-12-15UT       3.00         3.33         2.67         
-15-18UT       3.00         2.67         2.00         
-18-21UT       4.00         3.67         2.67         
-21-00UT       4.67 (G1)    3.67         3.00         
+             Dec 05       Dec 06       Dec 07
+00-03UT       3.00         3.67         2.67         
+03-06UT       2.33         3.67         2.67         
+06-09UT       2.00         3.00         2.33         
+09-12UT       1.33         2.67         2.33         
+12-15UT       3.00         2.67         2.00         
+15-18UT       4.67 (G1)    2.00         2.33         
+18-21UT       2.67         2.67         2.33         
+21-00UT       2.33         3.00         2.33         
 
-Rationale: G1 (Minor) geomagnetic storms are likely over 04-05 Dec due
-to influence from a negative polarity coronal hole.
+Rationale: G1 (Minor) geomagnetic storms are likely on 05 Dec due to
+coronal hole influence.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 04-Dec 06 2026
+Solar Radiation Storm Forecast for Dec 05-Dec 07 2026
 
-              Dec 04  Dec 05  Dec 06
+              Dec 05  Dec 06  Dec 07
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 04-Dec 06 2026
+Radio Blackout Forecast for Dec 05-Dec 07 2026
 
-              Dec 04        Dec 05        Dec 06
-R1-R2           25%           25%           25%
+              Dec 05        Dec 06        Dec 07
+R1-R2           20%           20%           20%
 R3 or greater    5%            5%            5%
 
-Rationale: There exists a chance for R1-R2 (Minor-Moderate) radio
-blackouts over 04-06 Dec.
+Rationale: There exists a slight chance for R1-R2 (Minor-Moderate) radio
+blackouts over 05-07 Dec.
 
 ```
