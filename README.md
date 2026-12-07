@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Sat, 05 Dec 2026 05:05:00 +0000
-**Title of the image:** MESSENGER's First Day
-**Description for the image:** <strong>Explanation:</strong> One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. <a href="https://www.universetoday.com/articles/length-of-day-on-mercury">On Mercury a solar day</a> is about 176 Earth days long and <a href="https://gazette.jhu.edu/2011/04/11/messenger-kicks-off-yearlong-campaign-of-mercury-science/">beginning in April 2011</a>, during its first Mercury solar day in orbit, the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER spacecraft</a> imaged nearly the entire surface of the <a href="https://science.nasa.gov/solar-system/planets/">innermost planet</a>.   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands <a href="https://science.nasa.gov/photojournal/galleries/pj-mercury/">of images</a> made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude <a href="https://en.wikipedia.org/wiki/Hun_Kal_%28crater%29">meridian</a>. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was <a href="https://science.nasa.gov/image-article/apod-2025-may-1-messenger-s-last-day-on-mercury/">targeted to impact</a> the surface on April 30, 2015. That marked the end of the first Mercury orbiter's <a href="https://messenger.jhuapl.edu/">pioneering exploration</a> of the rocky terrestrial world.<br><br><strong>Tomorrow's picture: </strong>Sunday's Childe
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/
+**Date image released:** Mon, 07 Dec 2026 05:05:00 +0000
+**Title of the image:** Deep Andromeda
+**Description for the image:** <strong>Explanation:</strong> What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by <a href="https://science.nasa.gov/earth/facts/">planet Earth</a>-based astronomers because it is the nearest large <a href="https://science.nasa.gov/universe/galaxies/types/#spiral-galaxies">spiral galaxy</a>. To many, <a href="https://science.nasa.gov/image-article/apod-2024-september-8-m31-the-andromeda-galaxy/">M31</a> is a familiar sight, with its dark <a href="https://en.wikipedia.org/wiki/Dust_lane">dust lane</a>s, bright <a href="https://en.wikipedia.org/wiki/Galactic_bulge">yellowish core</a>, and <a href="https://ned.ipac.caltech.edu/level5/ESSAYS/Carlberg/carlberg.html">spiral arms</a> traced by clouds of <a href="https://science.nasa.gov/image-article/apod-2025-july-8-the-pleiades-in-red-and-blue/">bright blue stars</a>. The <a href="https://app.astrobin.com/u/OgetayKayali?i=zv5vui">featured image</a> of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing <a href="https://en.wikipedia.org/wiki/Ionization">ionized</a> <a href="https://www.lanl.gov/science-engineering/periodic-table/element/oxygen">oxygen</a> and <a href="https://en.wikipedia.org/wiki/Hydrogen">hydrogen</a> gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive <a href="https://www.cosmotography.com/images/galactic_cirrus.html">interstellar clouds</a> in and around our <a href="https://science.nasa.gov/resource/the-milky-way-galaxy/">Milky Way Galaxy</a>. Some of the lighter clouds around the disk, though, likely result from stars <a href="https://i.pinimg.com/736x/19/04/ba/1904ba134e1a07532b8ff22d79043171.jpg">actually associated</a> with Andromeda.<br><br><strong>Tomorrow's Picture:</strong> Roman Sees<br><br>
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2013/october/n891_block.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,39 +49,39 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 05 1230 UTC
+:Issued: 2026 Dec 07 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 05-Dec 07 2026 is 4.67 (NOAA Scale
-G1).
+The greatest expected 3 hr Kp for Dec 07-Dec 09 2026 is 3.67 (below NOAA
+Scale levels).
 
-NOAA Kp index breakdown Dec 05-Dec 07 2026
+NOAA Kp index breakdown Dec 07-Dec 09 2026
 
-             Dec 05       Dec 06       Dec 07
-00-03UT       3.00         3.67         2.67         
-03-06UT       2.33         3.67         2.67         
-06-09UT       2.00         3.00         2.33         
-09-12UT       1.33         2.67         2.33         
-12-15UT       3.00         2.67         2.00         
-15-18UT       4.67 (G1)    2.00         2.33         
-18-21UT       2.67         2.67         2.33         
-21-00UT       2.33         3.00         2.33         
+             Dec 07       Dec 08       Dec 09
+00-03UT       2.67         2.00         1.67         
+03-06UT       3.00         2.67         2.67         
+06-09UT       2.33         2.67         2.67         
+09-12UT       1.67         2.33         2.00         
+12-15UT       2.33         2.00         1.67         
+15-18UT       1.33         1.00         2.67         
+18-21UT       1.67         1.67         3.67         
+21-00UT       2.67         2.00         3.67         
 
-Rationale: G1 (Minor) geomagnetic storms are likely on 05 Dec due to
-coronal hole influence.
+Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
+significant transient or recurrent solar wind features are forecast.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 05-Dec 07 2026
+Solar Radiation Storm Forecast for Dec 07-Dec 09 2026
 
-              Dec 05  Dec 06  Dec 07
+              Dec 07  Dec 08  Dec 09
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 05-Dec 07 2026
+Radio Blackout Forecast for Dec 07-Dec 09 2026
 
-              Dec 05        Dec 06        Dec 07
-R1-R2           20%           20%           20%
-R3 or greater    5%            5%            5%
+              Dec 07        Dec 08        Dec 09
+R1-R2           15%           15%           15%
+R3 or greater    1%            1%            1%
 
 Rationale: There exists a slight chance for R1-R2 (Minor-Moderate) radio
-blackouts over 05-07 Dec.
+blackouts over 07-09 Dec.
 
 ```
