@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Tue, 08 Dec 2026 08:16:43 +0000
-**Title of the image:** Carina Nebula Complex from Roman Space Telescope
-**Description for the image:** <strong>Explanation:</strong> How do stars form and die? To help answer this question, <a href="https://www.nasa.gov/">NASA</a>'s new <a href="https://science.nasa.gov/mission/roman-space-telescope/">Nancy Grace Roman Space Telescope</a> was deployed to image one of the busiest stellar neighborhoods visible from Earth: the <a href="https://science.nasa.gov/image-article/apod-2024-april-19-the-great-carina-nebula/">Carina Nebula</a> Complex. The <a href="https://science.nasa.gov/asset/roman/carina-nebula-complex/">featured image</a> is one of the <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">first taken</a> by the new <a href="https://science.nasa.gov/mission/roman-space-telescope/introducing-the-roman-space-telescope/">Roman telescope</a> and reveals previously unseen details in glowing gas and <a href="https://ned.ipac.caltech.edu/level5/March02/Li/Li2.html">dark dust</a> near young stars. Roman's image <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/">captures</a> a wide field that includes Carina's <a href="https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/">Cosmic Cliffs</a> of <a href="https://en.wikipedia.org/wiki/Star_formation">star formation</a> on the lower right of the central bubble, imaged in 2022 by the <a href="https://science.nasa.gov/mission/webb/">James Webb Space Telescope</a>. This mostly <a href="https://science.nasa.gov/ems/07_infraredwaves/">infrared</a> picture has been mapped to different <a href="https://science.nasa.gov/ems/09_visiblelight/">visible</a> colors, including the blue-colored <a href="https://science.nasa.gov/image-article/apod-2021-february-8-wr23-and-interstellar-clouds-in-carina/">circular arcs</a> of gas visible on the upper left. Generally, <a href="https://www.stsci.edu/roman">Roman</a> will frequently return to its wide fields to allow the exploration of the <a href="https://archive.aavso.org/types-of-variables-guide-for-beginners/">variability</a> of our universe, being projected to reveal evidence of thousands of <a href="https://science.nasa.gov/image-article/apod-2024-july-8-exoplanet-zoo-other-stars/">extrasolar planets</a> and <a href="https://media.gettyimages.com/id/113908644/photo/surprised-cat.jpg">discover</a> multitudes of <a href="https://science.nasa.gov/apod/the-nature-of-the-universe-great-debate-in-1998/">universe</a>-calibrating <a href="https://svs.gsfc.nasa.gov/20413/">supernovas</a>.<br><br><strong>Tomorrow:</strong> Gaia planets
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/
+**Date image released:** Thu, 10 Dec 2026 05:05:00 +0000
+**Title of the image:** Toward the Galactic Center with Roman
+**Description for the image:** <strong>Explanation:</strong> There are 300 million stars in the full resolution version of this <a href="https://science.nasa.gov/asset/roman/galactic-center/">image</a> from the <a href="https://science.nasa.gov/image-article/apod-2024-november-24-journey-to-the-center-of-the-galaxy/">Galactic Center</a>. It is one of the first seven images from <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/roman-space-telescope/">Roman Space Telescope</a> <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">released this week</a>. After its launch in <a href="https://science.nasa.gov/image-article/apod-2026-august-31-launch-of-the-roman-space-telescope/">August 30, 2026</a>, Roman completed its three-month <a href="https://science.nasa.gov/svs/roman-telescope-launch-and-orbit-at-l2/">journey</a> to L2, an <a href="https://solarsystem.nasa.gov/resources/754/what-is-a-lagrange-point/" target="_blank" rel="noreferrer noopener">Earth-Sun Lagrange point</a>. The <a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">first images</a>, obtained during its <a href="https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/">commissioning</a> phase, showcase its remarkable capabilities. For example, Roman will search for <a href="https://science.nasa.gov/exoplanets/">exoplanets</a> in two main ways. One is studying how detected stellar light is affected by a planet <a href="https://science.nasa.gov/mission/roman-space-telescope/transit-method/">transiting</a> in front of the star. Another is using a foreground star <a href="https://science.nasa.gov/mission/roman-space-telescope/microlensing/">as a lens</a> to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most <a href="https://images.unsplash.com/photo-1583726933256-b2d42e86ead5">crowded</a> stellar field in the sky. One of Roman's <a href="https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/">programs</a> is to repeatedly image this field, where it is expected to discover around <a href="https://www.nasa.gov/missions/roman-space-telescope/nasas-roman-mission-predicted-to-find-100000-transiting-planets/">100 thousand new worlds</a>.<br><br><strong>Tomorrow's image:</strong> what's next?
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 08 1230 UTC
+:Issued: 2026 Dec 10 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 08-Dec 10 2026 is 3.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 10-Dec 12 2026 is 2.33 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 08-Dec 10 2026
+NOAA Kp index breakdown Dec 10-Dec 12 2026
 
-             Dec 08       Dec 09       Dec 10
-00-03UT       1.00         1.67         2.67         
-03-06UT       2.00         2.67         2.00         
-06-09UT       1.33         2.67         2.00         
-09-12UT       1.67         2.00         2.00         
-12-15UT       2.00         1.67         2.00         
-15-18UT       1.00         2.67         2.00         
-18-21UT       1.67         3.67         2.00         
-21-00UT       2.00         3.67         2.33         
+             Dec 10       Dec 11       Dec 12
+00-03UT       2.00         1.67         1.67         
+03-06UT       2.33         1.33         1.33         
+06-09UT       2.00         1.33         1.33         
+09-12UT       1.00         1.33         1.33         
+12-15UT       2.00         1.33         1.33         
+15-18UT       2.00         1.33         1.33         
+18-21UT       2.00         1.67         1.67         
+21-00UT       2.33         1.67         1.67         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 08-Dec 10 2026
+Solar Radiation Storm Forecast for Dec 10-Dec 12 2026
 
-              Dec 08  Dec 09  Dec 10
+              Dec 10  Dec 11  Dec 12
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 08-Dec 10 2026
+Radio Blackout Forecast for Dec 10-Dec 12 2026
 
-              Dec 08        Dec 09        Dec 10
+              Dec 10        Dec 11        Dec 12
 R1-R2           15%           15%           15%
 R3 or greater    1%            1%            1%
 
 Rationale: There is a slight chance for R1-R2 (Minor-Moderate) radio
-blackouts on 08-10 Dec.
+blackouts through 12 Dec.
 
 ```
