@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Thu, 10 Dec 2026 05:05:00 +0000
-**Title of the image:** Toward the Galactic Center with Roman
-**Description for the image:** <strong>Explanation:</strong> There are 300 million stars in the full resolution version of this <a href="https://science.nasa.gov/asset/roman/galactic-center/">image</a> from the <a href="https://science.nasa.gov/image-article/apod-2024-november-24-journey-to-the-center-of-the-galaxy/">Galactic Center</a>. It is one of the first seven images from <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/roman-space-telescope/">Roman Space Telescope</a> <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">released this week</a>. After its launch in <a href="https://science.nasa.gov/image-article/apod-2026-august-31-launch-of-the-roman-space-telescope/">August 30, 2026</a>, Roman completed its three-month <a href="https://science.nasa.gov/svs/roman-telescope-launch-and-orbit-at-l2/">journey</a> to L2, an <a href="https://solarsystem.nasa.gov/resources/754/what-is-a-lagrange-point/" target="_blank" rel="noreferrer noopener">Earth-Sun Lagrange point</a>. The <a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">first images</a>, obtained during its <a href="https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/">commissioning</a> phase, showcase its remarkable capabilities. For example, Roman will search for <a href="https://science.nasa.gov/exoplanets/">exoplanets</a> in two main ways. One is studying how detected stellar light is affected by a planet <a href="https://science.nasa.gov/mission/roman-space-telescope/transit-method/">transiting</a> in front of the star. Another is using a foreground star <a href="https://science.nasa.gov/mission/roman-space-telescope/microlensing/">as a lens</a> to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most <a href="https://images.unsplash.com/photo-1583726933256-b2d42e86ead5">crowded</a> stellar field in the sky. One of Roman's <a href="https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/">programs</a> is to repeatedly image this field, where it is expected to discover around <a href="https://www.nasa.gov/missions/roman-space-telescope/nasas-roman-mission-predicted-to-find-100000-transiting-planets/">100 thousand new worlds</a>.<br><br><strong>Tomorrow's image:</strong> what's next?
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/
+**Date image released:** Fri, 11 Dec 2026 05:05:00 +0000
+**Title of the image:** Galaxies in the Furnace
+**Description for the image:** <strong>Explanation:</strong> An example of violence on a cosmic scale, enormous <a href="https://science.nasa.gov/universe/galaxies/types/#lenticular-galaxies">lenticular</a> galaxy NGC 1316 lies about 60 million light-years away <a href="https://earthsky.org/constellations/fornax-the-furnace-galaxy-hubble-ultra-deep-field/">toward Fornax</a>, the southern constellation of the Furnace. <a href="https://science.nasa.gov/asset/roman/fornax-a/">Captured here in exquisite detail</a> by the <a href="https://science.nasa.gov/mission/roman-space-telescope/">Nancy Grace Roman Space Telescope</a>, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung <a href="https://science.nasa.gov/image-article/apod-2008-june-19-the-star-streams-of-ngc-5907/">star streams</a> in loops and shells. Light from their close encounter would <a href="http://chandra.harvard.edu/photo/cosmic_lookback.html">have reached Earth</a> some 100 million years ago. <a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/">In the sharp Roman image</a><a>, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. </a><a href="https://science.nasa.gov/asset/hubble/the-dusty-galaxy-ngc-1316/">Complex dust lanes</a> visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the <a href="http://www.atlasoftheuniverse.com/galgrps/for.html">Fornax galaxy cluster</a>, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission <a href="https://science.nasa.gov/image-article/apod-2005-june-28-the-giant-radio-lobes-of-fornax-a/">extending well beyond</a> this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic <a href="https://shallowsky.com/blog/science/astro/roman-telescope-spider.html">12 spike diffraction</a> pattern.<br><br><strong>Tomorrow's picture: </strong>family portrait<br><br><a href="///Users/jtbonnel/Desktop/apodT/ap261210.html"></a>
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 10 1230 UTC
+:Issued: 2026 Dec 11 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 10-Dec 12 2026 is 2.33 (below NOAA
+The greatest expected 3 hr Kp for Dec 11-Dec 13 2026 is 3.67 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 10-Dec 12 2026
+NOAA Kp index breakdown Dec 11-Dec 13 2026
 
-             Dec 10       Dec 11       Dec 12
-00-03UT       2.00         1.67         1.67         
-03-06UT       2.33         1.33         1.33         
-06-09UT       2.00         1.33         1.33         
-09-12UT       1.00         1.33         1.33         
-12-15UT       2.00         1.33         1.33         
-15-18UT       2.00         1.33         1.33         
-18-21UT       2.00         1.67         1.67         
-21-00UT       2.33         1.67         1.67         
+             Dec 11       Dec 12       Dec 13
+00-03UT       3.00         1.67         1.67         
+03-06UT       2.00         1.33         1.00         
+06-09UT       0.67         1.33         1.00         
+09-12UT       1.33         1.33         2.67         
+12-15UT       1.33         1.33         3.33         
+15-18UT       1.33         1.33         3.33         
+18-21UT       1.67         1.67         2.67         
+21-00UT       1.67         1.67         3.67         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 10-Dec 12 2026
+Solar Radiation Storm Forecast for Dec 11-Dec 13 2026
 
-              Dec 10  Dec 11  Dec 12
+              Dec 11  Dec 12  Dec 13
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 10-Dec 12 2026
+Radio Blackout Forecast for Dec 11-Dec 13 2026
 
-              Dec 10        Dec 11        Dec 12
-R1-R2           15%           15%           15%
+              Dec 11        Dec 12        Dec 13
+R1-R2           20%           20%           15%
 R3 or greater    1%            1%            1%
 
 Rationale: There is a slight chance for R1-R2 (Minor-Moderate) radio
-blackouts through 12 Dec.
+blackouts through 13 Dec.
 
 ```
