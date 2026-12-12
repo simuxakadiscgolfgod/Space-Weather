@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Fri, 11 Dec 2026 05:05:00 +0000
-**Title of the image:** Galaxies in the Furnace
-**Description for the image:** <strong>Explanation:</strong> An example of violence on a cosmic scale, enormous <a href="https://science.nasa.gov/universe/galaxies/types/#lenticular-galaxies">lenticular</a> galaxy NGC 1316 lies about 60 million light-years away <a href="https://earthsky.org/constellations/fornax-the-furnace-galaxy-hubble-ultra-deep-field/">toward Fornax</a>, the southern constellation of the Furnace. <a href="https://science.nasa.gov/asset/roman/fornax-a/">Captured here in exquisite detail</a> by the <a href="https://science.nasa.gov/mission/roman-space-telescope/">Nancy Grace Roman Space Telescope</a>, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung <a href="https://science.nasa.gov/image-article/apod-2008-june-19-the-star-streams-of-ngc-5907/">star streams</a> in loops and shells. Light from their close encounter would <a href="http://chandra.harvard.edu/photo/cosmic_lookback.html">have reached Earth</a> some 100 million years ago. <a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/">In the sharp Roman image</a><a>, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. </a><a href="https://science.nasa.gov/asset/hubble/the-dusty-galaxy-ngc-1316/">Complex dust lanes</a> visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the <a href="http://www.atlasoftheuniverse.com/galgrps/for.html">Fornax galaxy cluster</a>, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission <a href="https://science.nasa.gov/image-article/apod-2005-june-28-the-giant-radio-lobes-of-fornax-a/">extending well beyond</a> this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic <a href="https://shallowsky.com/blog/science/astro/roman-telescope-spider.html">12 spike diffraction</a> pattern.<br><br><strong>Tomorrow's picture: </strong>family portrait<br><br><a href="///Users/jtbonnel/Desktop/apodT/ap261210.html"></a>
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/
+**Date image released:** Sat, 12 Dec 2026 05:05:00 +0000
+**Title of the image:** Phaethon's Brood
+**Description for the image:** <strong>Explanation:</strong> Based on its well-measured orbit, <a href="https://en.wikipedia.org/wiki/3200_Phaethon">3200 Phaethon</a> (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/">Geminid Meteor Shower</a>. Even though most meteor shower parents are comets, 3200 Phaethon is a known and <a href="https://www.jpl.nasa.gov/images/pia22185-arecibo-observatory-radar-imagery-of-phaethon-asteroid/">closely tracked near-Earth asteroid</a> with a 1.4 year orbital period. <a href="https://arxiv.org/abs/1306.3741">Rocky and sun-baked</a>, its <a href="https://arxiv.org/abs/1611.07061">perihelion or closest</a> approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid's rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower's very active peak on 2017 December 13. That was just three days before <a href="https://www.nasa.gov/solar-system/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/">3200 Phaethon's</a> historic <a href="http://www.skyandtelescope.com/observing/3200-phaethon/">close approach</a> to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn't <a href="https://en.wikipedia.org/wiki/3200_Phaethon#Close_approaches">expected until 2093</a>.<br><br><strong>Watch:</strong> <a href="https://www.planetary.org/articles/your-guide-meteor-shower">Geminid Meteor Shower</a><br><br><strong>Tomorrow's picture: </strong>meteor MAGIC
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 11 1230 UTC
+:Issued: 2026 Dec 12 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 11-Dec 13 2026 is 3.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 12-Dec 14 2026 is 3.67 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 11-Dec 13 2026
+NOAA Kp index breakdown Dec 12-Dec 14 2026
 
-             Dec 11       Dec 12       Dec 13
-00-03UT       3.00         1.67         1.67         
-03-06UT       2.00         1.33         1.00         
-06-09UT       0.67         1.33         1.00         
-09-12UT       1.33         1.33         2.67         
-12-15UT       1.33         1.33         3.33         
-15-18UT       1.33         1.33         3.33         
-18-21UT       1.67         1.67         2.67         
-21-00UT       1.67         1.67         3.67         
+             Dec 12       Dec 13       Dec 14
+00-03UT       2.33         1.67         3.67         
+03-06UT       3.67         1.00         3.00         
+06-09UT       2.33         1.00         2.67         
+09-12UT       1.33         2.67         2.67         
+12-15UT       1.33         3.33         2.33         
+15-18UT       1.33         3.33         2.00         
+18-21UT       1.67         2.67         2.00         
+21-00UT       1.67         3.67         3.00         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 11-Dec 13 2026
+Solar Radiation Storm Forecast for Dec 12-Dec 14 2026
 
-              Dec 11  Dec 12  Dec 13
+              Dec 12  Dec 13  Dec 14
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 11-Dec 13 2026
+Radio Blackout Forecast for Dec 12-Dec 14 2026
 
-              Dec 11        Dec 12        Dec 13
-R1-R2           20%           20%           15%
+              Dec 12        Dec 13        Dec 14
+R1-R2           20%           15%           15%
 R3 or greater    1%            1%            1%
 
-Rationale: There is a slight chance for R1-R2 (Minor-Moderate) radio
-blackouts through 13 Dec.
+Rationale: No R1 (Minor) or greater radio blackouts are expected. No
+significant active region flare activity is forecast.
 
 ```
