@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Sat, 12 Dec 2026 05:05:00 +0000
-**Title of the image:** Phaethon's Brood
-**Description for the image:** <strong>Explanation:</strong> Based on its well-measured orbit, <a href="https://en.wikipedia.org/wiki/3200_Phaethon">3200 Phaethon</a> (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/">Geminid Meteor Shower</a>. Even though most meteor shower parents are comets, 3200 Phaethon is a known and <a href="https://www.jpl.nasa.gov/images/pia22185-arecibo-observatory-radar-imagery-of-phaethon-asteroid/">closely tracked near-Earth asteroid</a> with a 1.4 year orbital period. <a href="https://arxiv.org/abs/1306.3741">Rocky and sun-baked</a>, its <a href="https://arxiv.org/abs/1611.07061">perihelion or closest</a> approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid's rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower's very active peak on 2017 December 13. That was just three days before <a href="https://www.nasa.gov/solar-system/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/">3200 Phaethon's</a> historic <a href="http://www.skyandtelescope.com/observing/3200-phaethon/">close approach</a> to planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn't <a href="https://en.wikipedia.org/wiki/3200_Phaethon#Close_approaches">expected until 2093</a>.<br><br><strong>Watch:</strong> <a href="https://www.planetary.org/articles/your-guide-meteor-shower">Geminid Meteor Shower</a><br><br><strong>Tomorrow's picture: </strong>meteor MAGIC
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/
+**Date image released:** Sun, 13 Dec 2026 05:05:00 +0000
+**Title of the image:** Geminid Meteors over MAGIC Telescopes
+**Description for the image:** <strong>Explanation:</strong> What's crashing into Earth's atmosphere? Last December it was <a href="https://science.nasa.gov/ems/12_gammarays/">gamma rays</a> from across the <a href="https://science.nasa.gov/image-article/apod-2025-november-23-the-observable-universe/">universe</a> and asteroid dust from across our <a href="https://science.nasa.gov/solar-system/solar-system-facts/">Solar System</a>. The <a href="https://lasp.colorado.edu/sdc/studying-dust/">dust grains</a> originated from asteroid <a href="https://en.wikipedia.org/wiki/3200_Phaethon">3200 Phaethon</a>, which produced last year's remarkably active <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminid meteor shower</a>. This week, this year's <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminids</a> should also be quite active. The <a href="https://www.instagram.com/p/DUJhiGZCCeF/">featured composite wide-angle image</a> collected meteors from thousands of exposures over five mid-December nights last year. The <a href="https://science.nasa.gov/apod/?date=250816">flashing meteor streak</a>s can be traced back to the shower's sky <a href="https://en.wikipedia.org/wiki/Radiant_(meteor_shower)">radiant</a> in the <a href="https://noirlab.edu/public/education/constellations/gemini/">constellation Gemini</a>. Also visible are the central band of our <a href="https://svs.gsfc.nasa.gov/14935/">Milky Way Galaxy</a> and <a href="https://science.nasa.gov/image-article/apod-2026-january-27-orions-treasures-over-snowy-mountains/">iconic nebulas</a> in the adjacent <a href="https://en.wikipedia.org/wiki/Orion_(constellation)">constellation</a> Orion. <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNHWjfXkdGEqDiWmf71S1l1mf527BgTuiW0zeeNwNyoi60H7k5OfF2i4&amp;s=10">Conversely</a>, traveling at the <a href="https://www.grc.nasa.gov/www/k-12/Numbers/Math/Mathematical_Thinking/how_fast_is_the_speed.htm">speed of light</a>, cosmic gamma rays impacting <a href="https://spaceplace.nasa.gov/atmosphere/">Earth's atmosphere</a> generated showers too, but <a href="https://science.nasa.gov/image-article/apod-2006-august-14-cosmic-rays/">showers</a> of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the <a href="https://lst.iac.es/info/about">LST</a>-1 and <a href="https://en.wikipedia.org/wiki/MAGIC_(telescope)#/media/File:MAGIC_Telescope_-_La_Palma.JPG">MAGIC telescope</a>s, Earth-based gamma-ray observatories on the <a href="https://youtu.be/BMeXCRqqaxo">Canary Island of La Palma</a>, <a href="https://en.wikipedia.org/wiki/Spain">Spain</a>.<br><br><strong>Tomorrow's picture: </strong><a href="https://apod.com/fap/ap261214.html">wings beyond wings</a>
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 12 1230 UTC
+:Issued: 2026 Dec 13 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 12-Dec 14 2026 is 3.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 13-Dec 15 2026 is 3.67 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 12-Dec 14 2026
+NOAA Kp index breakdown Dec 13-Dec 15 2026
 
-             Dec 12       Dec 13       Dec 14
-00-03UT       2.33         1.67         3.67         
-03-06UT       3.67         1.00         3.00         
-06-09UT       2.33         1.00         2.67         
-09-12UT       1.33         2.67         2.67         
-12-15UT       1.33         3.33         2.33         
-15-18UT       1.33         3.33         2.00         
-18-21UT       1.67         2.67         2.00         
-21-00UT       1.67         3.67         3.00         
+             Dec 13       Dec 14       Dec 15
+00-03UT       0.67         3.67         2.67         
+03-06UT       0.33         3.00         2.67         
+06-09UT       0.00         2.67         2.33         
+09-12UT       2.67         2.67         2.33         
+12-15UT       3.33         2.33         2.33         
+15-18UT       3.33         2.00         2.33         
+18-21UT       2.67         2.00         2.00         
+21-00UT       3.67         3.00         2.33         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 12-Dec 14 2026
+Solar Radiation Storm Forecast for Dec 13-Dec 15 2026
 
-              Dec 12  Dec 13  Dec 14
+              Dec 13  Dec 14  Dec 15
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,10 +92,10 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 12-Dec 14 2026
+Radio Blackout Forecast for Dec 13-Dec 15 2026
 
-              Dec 12        Dec 13        Dec 14
-R1-R2           20%           15%           15%
+              Dec 13        Dec 14        Dec 15
+R1-R2           15%           10%           10%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected. No
