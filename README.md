@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Sun, 13 Dec 2026 05:05:00 +0000
-**Title of the image:** Geminid Meteors over MAGIC Telescopes
-**Description for the image:** <strong>Explanation:</strong> What's crashing into Earth's atmosphere? Last December it was <a href="https://science.nasa.gov/ems/12_gammarays/">gamma rays</a> from across the <a href="https://science.nasa.gov/image-article/apod-2025-november-23-the-observable-universe/">universe</a> and asteroid dust from across our <a href="https://science.nasa.gov/solar-system/solar-system-facts/">Solar System</a>. The <a href="https://lasp.colorado.edu/sdc/studying-dust/">dust grains</a> originated from asteroid <a href="https://en.wikipedia.org/wiki/3200_Phaethon">3200 Phaethon</a>, which produced last year's remarkably active <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminid meteor shower</a>. This week, this year's <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminids</a> should also be quite active. The <a href="https://www.instagram.com/p/DUJhiGZCCeF/">featured composite wide-angle image</a> collected meteors from thousands of exposures over five mid-December nights last year. The <a href="https://science.nasa.gov/apod/?date=250816">flashing meteor streak</a>s can be traced back to the shower's sky <a href="https://en.wikipedia.org/wiki/Radiant_(meteor_shower)">radiant</a> in the <a href="https://noirlab.edu/public/education/constellations/gemini/">constellation Gemini</a>. Also visible are the central band of our <a href="https://svs.gsfc.nasa.gov/14935/">Milky Way Galaxy</a> and <a href="https://science.nasa.gov/image-article/apod-2026-january-27-orions-treasures-over-snowy-mountains/">iconic nebulas</a> in the adjacent <a href="https://en.wikipedia.org/wiki/Orion_(constellation)">constellation</a> Orion. <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNHWjfXkdGEqDiWmf71S1l1mf527BgTuiW0zeeNwNyoi60H7k5OfF2i4&amp;s=10">Conversely</a>, traveling at the <a href="https://www.grc.nasa.gov/www/k-12/Numbers/Math/Mathematical_Thinking/how_fast_is_the_speed.htm">speed of light</a>, cosmic gamma rays impacting <a href="https://spaceplace.nasa.gov/atmosphere/">Earth's atmosphere</a> generated showers too, but <a href="https://science.nasa.gov/image-article/apod-2006-august-14-cosmic-rays/">showers</a> of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the <a href="https://lst.iac.es/info/about">LST</a>-1 and <a href="https://en.wikipedia.org/wiki/MAGIC_(telescope)#/media/File:MAGIC_Telescope_-_La_Palma.JPG">MAGIC telescope</a>s, Earth-based gamma-ray observatories on the <a href="https://youtu.be/BMeXCRqqaxo">Canary Island of La Palma</a>, <a href="https://en.wikipedia.org/wiki/Spain">Spain</a>.<br><br><strong>Tomorrow's picture: </strong><a href="https://apod.com/fap/ap261214.html">wings beyond wings</a>
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/
+**Date image released:** Mon, 14 Dec 2026 05:05:00 +0000
+**Title of the image:** Wings of the Seagull Nebula
+**Description for the image:** <strong>Explanation:</strong> This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and <a href="https://unsplash.com/photos/gray-owl-on-brown-wooden-fence-during-daytime-hEKSPAg8axE">prominent</a> in many <a href="https://science.nasa.gov/image-article/apod-2025-june-26-the-seagull-nebula/">other</a> <a href="https://science.nasa.gov/image-article/apod-2024-march-13-the-seagull-nebula/">images</a> <a href="https://science.nasa.gov/image-article/apod-2024-february-21-seagull-nebula-over-pinnacles-peak/">of</a> <a href="https://science.nasa.gov/image-article/apod-2023-january-19-the-seagull-nebula/">the</a> <a href="https://en.wikipedia.org/wiki/Gull#/media/File:Armenian_Gull_Juvenile_in_flight,_Sevan_lake.jpg">Seagull</a> <a href="https://science.nasa.gov/image-article/apod-2016-december-15-seagull-to-sirius/">Nebula</a>. Dubbed <a href="https://www.eso.org/public/images/eso1306a/">Sh2-296</a>, these wings are <a href="https://arxiv.org/html/1906.00113v1">thought to be</a> part of a star-forming collision between a wall of existing gas and an expanding <a href="https://science.nasa.gov/earth/earth-observatory/seeing-shock-waves-86742/">shockwave</a> driven by <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-stellar-explosions/">supernovas</a> that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full <a href="https://svs.gsfc.nasa.gov/gallery/moonphase/">Moon</a>. They are colored red from the glow of <a href="https://www.lanl.gov/science-engineering/periodic-table/element/hydrogen">hydrogen</a> gas. These wings were likely caused by an older and now fading <a href="https://science.nasa.gov/image-article/apod-2024-january-4-zeta-oph-runaway-star/">shockwave</a> driven by <a href="https://esahubble.org/videos/heic0515a/">supernova</a>s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: <a href="https://en.wikipedia.org/wiki/NGC_2359">Thor's Helmet</a>.<br><br><strong>Tomorrow's picture:</strong> chasing the Sun
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 13 1230 UTC
+:Issued: 2026 Dec 15 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 13-Dec 15 2026 is 3.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 15-Dec 17 2026 is 4.00 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 13-Dec 15 2026
+NOAA Kp index breakdown Dec 15-Dec 17 2026
 
-             Dec 13       Dec 14       Dec 15
-00-03UT       0.67         3.67         2.67         
-03-06UT       0.33         3.00         2.67         
-06-09UT       0.00         2.67         2.33         
-09-12UT       2.67         2.67         2.33         
-12-15UT       3.33         2.33         2.33         
-15-18UT       3.33         2.00         2.33         
-18-21UT       2.67         2.00         2.00         
-21-00UT       3.67         3.00         2.33         
+             Dec 15       Dec 16       Dec 17
+00-03UT       2.67         2.67         3.00         
+03-06UT       2.67         2.33         2.00         
+06-09UT       2.33         2.00         2.00         
+09-12UT       2.33         2.00         2.00         
+12-15UT       2.33         2.00         2.67         
+15-18UT       2.33         2.33         2.67         
+18-21UT       2.00         2.33         2.67         
+21-00UT       2.33         2.00         4.00         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 13-Dec 15 2026
+Solar Radiation Storm Forecast for Dec 15-Dec 17 2026
 
-              Dec 13  Dec 14  Dec 15
+              Dec 15  Dec 16  Dec 17
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,10 +92,10 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 13-Dec 15 2026
+Radio Blackout Forecast for Dec 15-Dec 17 2026
 
-              Dec 13        Dec 14        Dec 15
-R1-R2           15%           10%           10%
+              Dec 15        Dec 16        Dec 17
+R1-R2            5%           10%           10%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected. No
