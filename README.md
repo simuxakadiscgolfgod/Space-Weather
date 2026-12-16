@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Tue, 15 Dec 2026 05:05:00 +0000
-**Title of the image:** Filaments on the Rotating Sun
-**Description for the image:** <strong>Explanation:</strong> Why does the <a href="https://science.nasa.gov/sun/">Sun</a> look like a fuzzy tennis ball? Today’s <a href="https://skyandtelescope.org/stargazing-and-observing/guide-to-observing-the-sun-in-h-alpha092321050923/">hydrogen-light image</a> is a 12-day composite from May 2026, inverted in brightness to highlight <a href="https://solarscience.msfc.nasa.gov/feature2.shtml">cooler, typically dark filaments</a> of <a href="https://www.youtube.com/watch?v=E3T2ldsdtMg">plasma</a> in the Sun’s magnetically active <a href="https://scied.ucar.edu/learning-zone/sun-space-weather/chromosphere">chromosphere</a>. As the Sun <a href="https://science.nasa.gov/image-article/apod-2014-march-12-the-sun-rotating/">rotates</a> from left to right, a pattern emerges: the fuzzy, ribbon-like <a href="https://science.nasa.gov/image-article/apod-2015-february-10-an-extremely-long-filament-on-the-sun/">filaments</a> near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “<a href="https://www.cosmos.esa.int/web/cesar/differential-rotation-and-chromosphere">differential rotation</a>,” meaning <a href="https://www.nasa.gov/image-article/solar-rotation-varies-by-latitude/">different parts rotate at different speeds</a>. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering <a href="https://science.nasa.gov/image-article/apod-2018-september-2-a-powerful-solar-flare/">flares</a> and <a href="https://science.nasa.gov/image-article/apod-2026-june-24-sdo-observes-a-coronal-mass-ejection/">eruptions</a>. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.<br><br><strong>Tomorrow's picture:</strong> the Baby Eagle has landed
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/
+**Date image released:** Wed, 16 Dec 2026 05:05:00 +0000
+**Title of the image:** LBN 777: the Baby Eagle Nebula
+**Description for the image:** <strong>Explanation:</strong> From Baby Eagle to baby stars! <a href="https://www.instagram.com/p/DgscK3lgP6e/">Today’s image</a> reveals <a href="https://noirlab.edu/public/images/noao-lbn777/">LBN 777</a>, also known as the <a href="https://science.nasa.gov/image-article/apod-2015-may-22-a-dark-and-dusty-sky/">Baby Eagle Nebula</a>. Despite being relatively faint, this nebula is listed in <a href="https://baas.aas.org/pub/2025i024/release/2">Beverly Lynds</a>’ <a href="https://scixplorer.org/abs/1965ApJS...12..163L/abstract">Catalogue of Bright Nebulas</a>. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a <a href="https://www.britannica.com/science/reflection-nebula">reflection nebula</a>. It is fitting that the Baby Eagle is located in the <a href="https://www.herschel.caltech.edu/image/nhsc2017-002c">Taurus Molecular Cloud</a>, a network of cold clouds of dust and molecular hydrogen that clump together to form <a href="https://science.nasa.gov/exoplanets/resources/life-and-death/chapter-1/">baby stars</a>. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/">Orion Nebula</a>, for example, was seen by <a href="https://www.indigenousmexico.org/articles/indigenous-yucatan-the-center-of-the-mayan-world">the Mayans</a> as <a href="https://nightsky.jpl.nasa.gov/news/174/">a cosmic fire of creation</a>. The <a href="https://science.nasa.gov/image-article/apod-2016-november-30-milky-way-over-shipwreck/">Coal Sack Nebula</a> forms the head of the <a href="https://www.ngarrngga.org/case-study/case-study-1-the-celestial-emu">Celestial Emu</a> in some Aboriginal cultures. <a href="https://science.nasa.gov/mission/hubble/multimedia/name-that-nebula/">What creature do you see</a>?<br><br><strong>Tomorrow's picture:</strong> Did you catch the Geminids?
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,12 +49,12 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 16 0030 UTC
+:Issued: 2026 Dec 16 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
 The greatest expected 3 hr Kp for Dec 16-Dec 18 2026 is 4.00 (below NOAA
 Scale levels).
@@ -62,7 +62,7 @@ Scale levels).
 NOAA Kp index breakdown Dec 16-Dec 18 2026
 
              Dec 16       Dec 17       Dec 18
-00-03UT       2.67         4.00         2.67         
+00-03UT       1.67         4.00         2.67         
 03-06UT       2.33         3.00         2.67         
 06-09UT       2.00         2.00         2.33         
 09-12UT       2.00         2.00         2.00         
@@ -71,8 +71,8 @@ NOAA Kp index breakdown Dec 16-Dec 18 2026
 18-21UT       2.33         2.67         2.67         
 21-00UT       2.67         3.00         2.33         
 
-Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
-significant transient or recurrent solar wind features are forecast.
+Rationale: No G1 (Minor) or greater geomagnetic storms are expected
+through 18 Dec.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
@@ -84,9 +84,8 @@ Solar Radiation Storm Forecast for Dec 16-Dec 18 2026
               Dec 16  Dec 17  Dec 18
 S1 or greater    1%      1%      1%
 
-Rationale: No S1 (Minor) or greater solar radiation storms are expected.
-No significant active region activity favorable for radiation storm
-production is forecast.
+Rationale: No S1 (Minor) or greater solar radiation storms are expected
+through 18 Dec.
 
 C. NOAA Radio Blackout Activity and Forecast
 
@@ -98,7 +97,7 @@ Radio Blackout Forecast for Dec 16-Dec 18 2026
 R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected. No
-significant active region flare activity is forecast.
+Rationale: No R1 (Minor) or greater radio blackouts are expected through
+18 Dec.
 
 ```
