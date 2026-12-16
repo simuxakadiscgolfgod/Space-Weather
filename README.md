@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Mon, 14 Dec 2026 05:05:00 +0000
-**Title of the image:** Wings of the Seagull Nebula
-**Description for the image:** <strong>Explanation:</strong> This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and <a href="https://unsplash.com/photos/gray-owl-on-brown-wooden-fence-during-daytime-hEKSPAg8axE">prominent</a> in many <a href="https://science.nasa.gov/image-article/apod-2025-june-26-the-seagull-nebula/">other</a> <a href="https://science.nasa.gov/image-article/apod-2024-march-13-the-seagull-nebula/">images</a> <a href="https://science.nasa.gov/image-article/apod-2024-february-21-seagull-nebula-over-pinnacles-peak/">of</a> <a href="https://science.nasa.gov/image-article/apod-2023-january-19-the-seagull-nebula/">the</a> <a href="https://en.wikipedia.org/wiki/Gull#/media/File:Armenian_Gull_Juvenile_in_flight,_Sevan_lake.jpg">Seagull</a> <a href="https://science.nasa.gov/image-article/apod-2016-december-15-seagull-to-sirius/">Nebula</a>. Dubbed <a href="https://www.eso.org/public/images/eso1306a/">Sh2-296</a>, these wings are <a href="https://arxiv.org/html/1906.00113v1">thought to be</a> part of a star-forming collision between a wall of existing gas and an expanding <a href="https://science.nasa.gov/earth/earth-observatory/seeing-shock-waves-86742/">shockwave</a> driven by <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-stellar-explosions/">supernovas</a> that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full <a href="https://svs.gsfc.nasa.gov/gallery/moonphase/">Moon</a>. They are colored red from the glow of <a href="https://www.lanl.gov/science-engineering/periodic-table/element/hydrogen">hydrogen</a> gas. These wings were likely caused by an older and now fading <a href="https://science.nasa.gov/image-article/apod-2024-january-4-zeta-oph-runaway-star/">shockwave</a> driven by <a href="https://esahubble.org/videos/heic0515a/">supernova</a>s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: <a href="https://en.wikipedia.org/wiki/NGC_2359">Thor's Helmet</a>.<br><br><strong>Tomorrow's picture:</strong> chasing the Sun
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/
+**Date image released:** Tue, 15 Dec 2026 05:05:00 +0000
+**Title of the image:** Filaments on the Rotating Sun
+**Description for the image:** <strong>Explanation:</strong> Why does the <a href="https://science.nasa.gov/sun/">Sun</a> look like a fuzzy tennis ball? Today’s <a href="https://skyandtelescope.org/stargazing-and-observing/guide-to-observing-the-sun-in-h-alpha092321050923/">hydrogen-light image</a> is a 12-day composite from May 2026, inverted in brightness to highlight <a href="https://solarscience.msfc.nasa.gov/feature2.shtml">cooler, typically dark filaments</a> of <a href="https://www.youtube.com/watch?v=E3T2ldsdtMg">plasma</a> in the Sun’s magnetically active <a href="https://scied.ucar.edu/learning-zone/sun-space-weather/chromosphere">chromosphere</a>. As the Sun <a href="https://science.nasa.gov/image-article/apod-2014-march-12-the-sun-rotating/">rotates</a> from left to right, a pattern emerges: the fuzzy, ribbon-like <a href="https://science.nasa.gov/image-article/apod-2015-february-10-an-extremely-long-filament-on-the-sun/">filaments</a> near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “<a href="https://www.cosmos.esa.int/web/cesar/differential-rotation-and-chromosphere">differential rotation</a>,” meaning <a href="https://www.nasa.gov/image-article/solar-rotation-varies-by-latitude/">different parts rotate at different speeds</a>. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering <a href="https://science.nasa.gov/image-article/apod-2018-september-2-a-powerful-solar-flare/">flares</a> and <a href="https://science.nasa.gov/image-article/apod-2026-june-24-sdo-observes-a-coronal-mass-ejection/">eruptions</a>. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.<br><br><strong>Tomorrow's picture:</strong> the Baby Eagle has landed
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 15 0030 UTC
+:Issued: 2026 Dec 16 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 15-Dec 17 2026 is 4.00 (below NOAA
+The greatest expected 3 hr Kp for Dec 16-Dec 18 2026 is 4.00 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 15-Dec 17 2026
+NOAA Kp index breakdown Dec 16-Dec 18 2026
 
-             Dec 15       Dec 16       Dec 17
-00-03UT       2.67         2.67         3.00         
-03-06UT       2.67         2.33         2.00         
-06-09UT       2.33         2.00         2.00         
-09-12UT       2.33         2.00         2.00         
-12-15UT       2.33         2.00         2.67         
-15-18UT       2.33         2.33         2.67         
-18-21UT       2.00         2.33         2.67         
-21-00UT       2.33         2.00         4.00         
+             Dec 16       Dec 17       Dec 18
+00-03UT       2.67         4.00         2.67         
+03-06UT       2.33         3.00         2.67         
+06-09UT       2.00         2.00         2.33         
+09-12UT       2.00         2.00         2.00         
+12-15UT       1.00         1.67         2.00         
+15-18UT       1.67         2.00         2.33         
+18-21UT       2.33         2.67         2.67         
+21-00UT       2.67         3.00         2.33         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 15-Dec 17 2026
+Solar Radiation Storm Forecast for Dec 16-Dec 18 2026
 
-              Dec 15  Dec 16  Dec 17
+              Dec 16  Dec 17  Dec 18
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,10 +92,10 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 15-Dec 17 2026
+Radio Blackout Forecast for Dec 16-Dec 18 2026
 
-              Dec 15        Dec 16        Dec 17
-R1-R2            5%           10%           10%
+              Dec 16        Dec 17        Dec 18
+R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected. No
