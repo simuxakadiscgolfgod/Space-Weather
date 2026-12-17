@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Wed, 16 Dec 2026 05:05:00 +0000
-**Title of the image:** LBN 777: the Baby Eagle Nebula
-**Description for the image:** <strong>Explanation:</strong> From Baby Eagle to baby stars! <a href="https://www.instagram.com/p/DgscK3lgP6e/">Today’s image</a> reveals <a href="https://noirlab.edu/public/images/noao-lbn777/">LBN 777</a>, also known as the <a href="https://science.nasa.gov/image-article/apod-2015-may-22-a-dark-and-dusty-sky/">Baby Eagle Nebula</a>. Despite being relatively faint, this nebula is listed in <a href="https://baas.aas.org/pub/2025i024/release/2">Beverly Lynds</a>’ <a href="https://scixplorer.org/abs/1965ApJS...12..163L/abstract">Catalogue of Bright Nebulas</a>. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a <a href="https://www.britannica.com/science/reflection-nebula">reflection nebula</a>. It is fitting that the Baby Eagle is located in the <a href="https://www.herschel.caltech.edu/image/nhsc2017-002c">Taurus Molecular Cloud</a>, a network of cold clouds of dust and molecular hydrogen that clump together to form <a href="https://science.nasa.gov/exoplanets/resources/life-and-death/chapter-1/">baby stars</a>. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The <a href="https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/">Orion Nebula</a>, for example, was seen by <a href="https://www.indigenousmexico.org/articles/indigenous-yucatan-the-center-of-the-mayan-world">the Mayans</a> as <a href="https://nightsky.jpl.nasa.gov/news/174/">a cosmic fire of creation</a>. The <a href="https://science.nasa.gov/image-article/apod-2016-november-30-milky-way-over-shipwreck/">Coal Sack Nebula</a> forms the head of the <a href="https://www.ngarrngga.org/case-study/case-study-1-the-celestial-emu">Celestial Emu</a> in some Aboriginal cultures. <a href="https://science.nasa.gov/mission/hubble/multimedia/name-that-nebula/">What creature do you see</a>?<br><br><strong>Tomorrow's picture:</strong> Did you catch the Geminids?
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/
+**Date image released:** Thu, 17 Dec 2026 05:05:00 +0000
+**Title of the image:** Geminids Between Winter Walnut Trees
+**Description for the image:** <strong>Explanation:</strong> Do you <a href="https://www.mentalfloss.com/culture/folklore-mythology/why-we-wish-on-shooting-stars">make a wish</a> when you see a shooting star? You could have made about fifty <a href="https://en.wikipedia.org/wiki/When_You_Wish_Upon_a_Star">wishes</a> per hour when the <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminids</a> meteor shower <a href="https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/">peaked</a> this year on the night of December 13. This composite image was taken in <a href="https://www.youtube.com/watch?v=qmkGgiix0GY">Torraño</a>, <a href="https://en.wikipedia.org/wiki/Spain">Spain</a>, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the <a href="https://education.nationalgeographic.org/resource/hemisphere/">Northern Hemisphere</a>'s <a href="https://spaceplace.nasa.gov/seasons/en/">winter</a>. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of <a href="https://science.nasa.gov/solar-system/skywatching/night-sky-network/gemini-constellation/">Gemini, the Twins</a>, or you might look out for one of the <a href="https://www.imo.net/calendar/">next opportunities</a>. Unusually for <a href="https://science.nasa.gov/image-article/apod/apod-2026-august-12-perseids-over-a-little-planet/">meteor showers</a>, the Geminids are caused by dust grains from an <a href="https://science.nasa.gov/image-article/apod-2025-december-18-jupiter-and-the-meteors-from-gemini/">asteroid</a>, not by a <a href="https://science.nasa.gov/image-article/apod-2024-august-8-periodic-comet-swift-tuttle/">comet</a>. <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/">Asteroid 3200 Phaethon</a> was named after the <a href="https://www.britannica.com/topic/Phaethon-Greek-mythology">son of the sun god</a> in Greek mythology, whose wish it was to <a href="https://upload.wikimedia.org/wikipedia/commons/e/eb/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_%28National_Gallery_of_Art%29.jpg">drive the chariot of the sun</a> for one day, with rather <a href="https://www.nga.gov/educational-resources/greco-roman-origin-myths/fall-phaeton">unfortunate results</a>. <br><br><strong>Gallery:</strong>  <a href="https://www.facebook.com/media/set/?set=a.1170375589024350&amp;type=3" target="_blank" rel="noreferrer noopener">Geminids Meteor Shower of 2026</a><br><strong>Tomorrow's picture:</strong> what's next?
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,55 +49,56 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 16 1230 UTC
+:Issued: 2026 Dec 17 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 16-Dec 18 2026 is 4.00 (below NOAA
+The greatest expected 3 hr Kp for Dec 17-Dec 19 2026 is 3.67 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 16-Dec 18 2026
+NOAA Kp index breakdown Dec 17-Dec 19 2026
 
-             Dec 16       Dec 17       Dec 18
-00-03UT       1.67         4.00         2.67         
-03-06UT       2.33         3.00         2.67         
-06-09UT       2.00         2.00         2.33         
-09-12UT       2.00         2.00         2.00         
-12-15UT       1.00         1.67         2.00         
-15-18UT       1.67         2.00         2.33         
-18-21UT       2.33         2.67         2.67         
-21-00UT       2.67         3.00         2.33         
+             Dec 17       Dec 18       Dec 19
+00-03UT       1.67         2.67         2.33         
+03-06UT       1.33         2.67         2.67         
+06-09UT       1.33         2.33         2.33         
+09-12UT       3.67         2.00         2.00         
+12-15UT       2.67         2.00         2.00         
+15-18UT       2.00         2.33         2.00         
+18-21UT       2.00         2.67         2.00         
+21-00UT       3.00         2.33         3.33         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected
-through 18 Dec.
+through 19 Dec, though a negative polarity high speed stream is
+anticipated to begin onset late 17 Dec or early 18 Dec.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 16-Dec 18 2026
+Solar Radiation Storm Forecast for Dec 17-Dec 19 2026
 
-              Dec 16  Dec 17  Dec 18
+              Dec 17  Dec 18  Dec 19
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected
-through 18 Dec.
+through 19 Dec.
 
 C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 16-Dec 18 2026
+Radio Blackout Forecast for Dec 17-Dec 19 2026
 
-              Dec 16        Dec 17        Dec 18
+              Dec 17        Dec 18        Dec 19
 R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected through
-18 Dec.
+19 Dec.
 
 ```
