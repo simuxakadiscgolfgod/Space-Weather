@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Thu, 17 Dec 2026 05:05:00 +0000
-**Title of the image:** Geminids Between Winter Walnut Trees
-**Description for the image:** <strong>Explanation:</strong> Do you <a href="https://www.mentalfloss.com/culture/folklore-mythology/why-we-wish-on-shooting-stars">make a wish</a> when you see a shooting star? You could have made about fifty <a href="https://en.wikipedia.org/wiki/When_You_Wish_Upon_a_Star">wishes</a> per hour when the <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminids</a> meteor shower <a href="https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/">peaked</a> this year on the night of December 13. This composite image was taken in <a href="https://www.youtube.com/watch?v=qmkGgiix0GY">Torraño</a>, <a href="https://en.wikipedia.org/wiki/Spain">Spain</a>, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the <a href="https://education.nationalgeographic.org/resource/hemisphere/">Northern Hemisphere</a>'s <a href="https://spaceplace.nasa.gov/seasons/en/">winter</a>. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of <a href="https://science.nasa.gov/solar-system/skywatching/night-sky-network/gemini-constellation/">Gemini, the Twins</a>, or you might look out for one of the <a href="https://www.imo.net/calendar/">next opportunities</a>. Unusually for <a href="https://science.nasa.gov/image-article/apod/apod-2026-august-12-perseids-over-a-little-planet/">meteor showers</a>, the Geminids are caused by dust grains from an <a href="https://science.nasa.gov/image-article/apod-2025-december-18-jupiter-and-the-meteors-from-gemini/">asteroid</a>, not by a <a href="https://science.nasa.gov/image-article/apod-2024-august-8-periodic-comet-swift-tuttle/">comet</a>. <a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/">Asteroid 3200 Phaethon</a> was named after the <a href="https://www.britannica.com/topic/Phaethon-Greek-mythology">son of the sun god</a> in Greek mythology, whose wish it was to <a href="https://upload.wikimedia.org/wikipedia/commons/e/eb/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_%28National_Gallery_of_Art%29.jpg">drive the chariot of the sun</a> for one day, with rather <a href="https://www.nga.gov/educational-resources/greco-roman-origin-myths/fall-phaeton">unfortunate results</a>. <br><br><strong>Gallery:</strong>  <a href="https://www.facebook.com/media/set/?set=a.1170375589024350&amp;type=3" target="_blank" rel="noreferrer noopener">Geminids Meteor Shower of 2026</a><br><strong>Tomorrow's picture:</strong> what's next?
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/
+**Date image released:** Fri, 18 Dec 2026 05:05:00 +0000
+**Title of the image:** Candidate GRB Lens Pair
+**Description for the image:** <strong>Explanation:</strong>  Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/fermi/">Fermi</a> detected a <a href="https://science.nasa.gov/universe/gamma-ray-bursts-harvesting-knowledge-from-the-universes-most-powerful-explosions/">gamma-ray burst</a> (GRB) -- which is not unusual because <a href="https://en.wikipedia.org/wiki/Gamma-ray_burst#/media/File:BATSE_2704.jpg">thousands of GRBs</a> have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four <a href="https://science.nasa.gov/image-article/apod-2000-july-2-gamma-ray-burst-a-milestone-explosion/">GRB</a>s -- again not unusual.  What is quite unusual is that two of these GRBs came from nearly the <a href="https://skydex.org/grb-251115a-251214b-lensed">same location</a> on the sky and had nearly the same pattern of brightness fluctuations.  An <a href="https://skydex.org/grb-251115a-251214b-lensed">exciting claim</a> first made by <a href="https://science.nasa.gov/citizen-science/">citizen</a> scientist  <a href="https://x.com/vibecadding">Cameron Buccellato</a> -- who found the pair <a href="https://x.com/vibecadding/status/2131507876560830596?s=58">using AI</a> -- is that GRB 251115A and GRB 251214B are really images of the same GRB being <a href="https://science.nasa.gov/image-article/apod-2025-october-7-sn-encore-a-second-supernova-seen-several-times/">gravitationally lensed</a>.  If so, this would be the first clear case for the <a href="https://scixplorer.org/abs/1992ApJ...389L..41M/abstract">gravitational lensing of GRBs</a>, although independent checking is ongoing.  <a href="https://arxiv.org/abs/2503.19977">Gravitational lensing of GRBs</a> could, in principle, <a href="https://static.wixstatic.com/media/ff4a27_ce8094eecc6648c4981dcfb2cd20c026~mv2.jpg">enable science</a> that includes calibrations of the <a href="https://en.wikipedia.org/wiki/Hubble%27s_law">expansion rate</a> and <a href="https://scixplorer.org/abs/2018PhRvD..98l3523J/abstract">composition</a> of our universe.<br><br><strong>Tomorrow's picture: </strong>open space
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,56 +49,57 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 17 1230 UTC
+:Issued: 2026 Dec 18 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 17-Dec 19 2026 is 3.67 (below NOAA
-Scale levels).
+The greatest expected 3 hr Kp for Dec 18-Dec 20 2026 is 5.00 (NOAA Scale
+G1).
 
-NOAA Kp index breakdown Dec 17-Dec 19 2026
+NOAA Kp index breakdown Dec 18-Dec 20 2026
 
-             Dec 17       Dec 18       Dec 19
-00-03UT       1.67         2.67         2.33         
-03-06UT       1.33         2.67         2.67         
-06-09UT       1.33         2.33         2.33         
-09-12UT       3.67         2.00         2.00         
-12-15UT       2.67         2.00         2.00         
-15-18UT       2.00         2.33         2.00         
-18-21UT       2.00         2.67         2.00         
-21-00UT       3.00         2.33         3.33         
+             Dec 18       Dec 19       Dec 20
+00-03UT       2.67         2.33         3.33         
+03-06UT       2.67         2.67         5.00 (G1)    
+06-09UT       2.33         2.33         4.67 (G1)    
+09-12UT       2.00         2.00         4.33         
+12-15UT       2.00         2.00         3.67         
+15-18UT       2.33         2.00         3.33         
+18-21UT       2.67         2.00         2.33         
+21-00UT       2.33         3.33         2.67         
 
-Rationale: No G1 (Minor) or greater geomagnetic storms are expected
-through 19 Dec, though a negative polarity high speed stream is
-anticipated to begin onset late 17 Dec or early 18 Dec.
+Rationale: Isolated G1 (Minor) geomagnetic storm periods are likely on
+20 Dec due to negative polarity CH HSS and the anticipated arrival of
+the 17 Dec CME.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 17-Dec 19 2026
+Solar Radiation Storm Forecast for Dec 18-Dec 20 2026
 
-              Dec 17  Dec 18  Dec 19
+              Dec 18  Dec 19  Dec 20
 S1 or greater    1%      1%      1%
 
-Rationale: No S1 (Minor) or greater solar radiation storms are expected
-through 19 Dec.
+Rationale: No S1 (Minor) or greater solar radiation storms are expected.
+No significant active region activity favorable for radiation storm
+production is forecast.
 
 C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 17-Dec 19 2026
+Radio Blackout Forecast for Dec 18-Dec 20 2026
 
-              Dec 17        Dec 18        Dec 19
-R1-R2            5%            5%            5%
+              Dec 18        Dec 19        Dec 20
+R1-R2            1%            1%            1%
 R3 or greater    1%            1%            1%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected through
-19 Dec.
+Rationale: No R1 (Minor) or greater radio blackouts are expected. No
+significant active region flare activity is forecast.
 
 ```
