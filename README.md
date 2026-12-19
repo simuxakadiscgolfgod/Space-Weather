@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Fri, 18 Dec 2026 05:05:00 +0000
-**Title of the image:** Candidate GRB Lens Pair
-**Description for the image:** <strong>Explanation:</strong>  Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/fermi/">Fermi</a> detected a <a href="https://science.nasa.gov/universe/gamma-ray-bursts-harvesting-knowledge-from-the-universes-most-powerful-explosions/">gamma-ray burst</a> (GRB) -- which is not unusual because <a href="https://en.wikipedia.org/wiki/Gamma-ray_burst#/media/File:BATSE_2704.jpg">thousands of GRBs</a> have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four <a href="https://science.nasa.gov/image-article/apod-2000-july-2-gamma-ray-burst-a-milestone-explosion/">GRB</a>s -- again not unusual.  What is quite unusual is that two of these GRBs came from nearly the <a href="https://skydex.org/grb-251115a-251214b-lensed">same location</a> on the sky and had nearly the same pattern of brightness fluctuations.  An <a href="https://skydex.org/grb-251115a-251214b-lensed">exciting claim</a> first made by <a href="https://science.nasa.gov/citizen-science/">citizen</a> scientist  <a href="https://x.com/vibecadding">Cameron Buccellato</a> -- who found the pair <a href="https://x.com/vibecadding/status/2131507876560830596?s=58">using AI</a> -- is that GRB 251115A and GRB 251214B are really images of the same GRB being <a href="https://science.nasa.gov/image-article/apod-2025-october-7-sn-encore-a-second-supernova-seen-several-times/">gravitationally lensed</a>.  If so, this would be the first clear case for the <a href="https://scixplorer.org/abs/1992ApJ...389L..41M/abstract">gravitational lensing of GRBs</a>, although independent checking is ongoing.  <a href="https://arxiv.org/abs/2503.19977">Gravitational lensing of GRBs</a> could, in principle, <a href="https://static.wixstatic.com/media/ff4a27_ce8094eecc6648c4981dcfb2cd20c026~mv2.jpg">enable science</a> that includes calibrations of the <a href="https://en.wikipedia.org/wiki/Hubble%27s_law">expansion rate</a> and <a href="https://scixplorer.org/abs/2018PhRvD..98l3523J/abstract">composition</a> of our universe.<br><br><strong>Tomorrow's picture: </strong>open space
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/
+**Date image released:** Sat, 19 Dec 2026 05:05:00 +0000
+**Title of the image:** Pinhole Panorama Solargraph
+**Description for the image:** <strong>Explanation:</strong> <a href="https://science.nasa.gov/image-article/apod-2019-december-21-solstice-to-solstice-solargraph-timelapse/">The annual drift</a> of the Sun's <a href="https://en.wikipedia.org/wiki/Sun_path">daily arc</a> through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole <a href="https://science.nasa.gov/image-article/apod-2024-april-13-palm-tree-partial-eclipse/">projecting an image</a> on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice.  The track closest to the horizon is <a href="https://science.nasa.gov/image-article/apod/apod-2025-december-21-solstice-on-a-spinning-earth/">at the solstice</a> that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/">fall on December 21.</a><br><br><strong>Tomorrow's picture: </strong>a year of sunsets
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,40 +49,39 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 18 0030 UTC
+:Issued: 2026 Dec 19 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 18-Dec 20 2026 is 5.00 (NOAA Scale
+The greatest expected 3 hr Kp for Dec 19-Dec 21 2026 is 5.00 (NOAA Scale
 G1).
 
-NOAA Kp index breakdown Dec 18-Dec 20 2026
+NOAA Kp index breakdown Dec 19-Dec 21 2026
 
-             Dec 18       Dec 19       Dec 20
-00-03UT       2.67         2.33         3.33         
-03-06UT       2.67         2.67         5.00 (G1)    
-06-09UT       2.33         2.33         4.67 (G1)    
-09-12UT       2.00         2.00         4.33         
-12-15UT       2.00         2.00         3.67         
-15-18UT       2.33         2.00         3.33         
-18-21UT       2.67         2.00         2.33         
-21-00UT       2.33         3.33         2.67         
+             Dec 19       Dec 20       Dec 21
+00-03UT       1.00         3.33         4.67 (G1)    
+03-06UT       2.00         2.33         4.67 (G1)    
+06-09UT       1.67         2.67         3.67         
+09-12UT       1.00         3.33         3.67         
+12-15UT       1.00         3.67         3.67         
+15-18UT       0.67         4.33         3.33         
+18-21UT       0.67         4.67 (G1)    3.33         
+21-00UT       1.67         5.00 (G1)    3.33         
 
-Rationale: Isolated G1 (Minor) geomagnetic storm periods are likely on
-20 Dec due to negative polarity CH HSS and the anticipated arrival of
-the 17 Dec CME.
+Rationale: Periods of G1 (Minor) geomagnetic storming are likely 20-21
+Dec due to the anticipated arrival of the 17 Dec CME.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 18-Dec 20 2026
+Solar Radiation Storm Forecast for Dec 19-Dec 21 2026
 
-              Dec 18  Dec 19  Dec 20
+              Dec 19  Dec 20  Dec 21
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -93,9 +92,9 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 18-Dec 20 2026
+Radio Blackout Forecast for Dec 19-Dec 21 2026
 
-              Dec 18        Dec 19        Dec 20
+              Dec 19        Dec 20        Dec 21
 R1-R2            1%            1%            1%
 R3 or greater    1%            1%            1%
 
