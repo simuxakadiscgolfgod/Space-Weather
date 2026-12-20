@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Sat, 19 Dec 2026 05:05:00 +0000
-**Title of the image:** Pinhole Panorama Solargraph
-**Description for the image:** <strong>Explanation:</strong> <a href="https://science.nasa.gov/image-article/apod-2019-december-21-solstice-to-solstice-solargraph-timelapse/">The annual drift</a> of the Sun's <a href="https://en.wikipedia.org/wiki/Sun_path">daily arc</a> through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole <a href="https://science.nasa.gov/image-article/apod-2024-april-13-palm-tree-partial-eclipse/">projecting an image</a> on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice.  The track closest to the horizon is <a href="https://science.nasa.gov/image-article/apod/apod-2025-december-21-solstice-on-a-spinning-earth/">at the solstice</a> that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/">fall on December 21.</a><br><br><strong>Tomorrow's picture: </strong>a year of sunsets
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
+**Date image released:** Sun, 20 Dec 2026 05:05:00 +0000
+**Title of the image:** Solstice: A Year of California Sunsets
+**Description for the image:** <strong>Explanation:</strong> Does the Sun always set in the same direction? No. As the months change, the <a href="https://science.nasa.gov/earth/earth-observatory/an-epic-view-of-the-seasons/">direction toward</a> the setting Sun changes, too. The <a href="https://app.astrobin.com/u/AaronW?i=zhwadu">featured image</a> shows the direction of sunset every month from December 2024 to December 2025 as seen from <a href="https://youtu.be/9-aXavwn5BQ">Santa Monica</a>, <a href="https://en.wikipedia.org/wiki/California">California</a>, <a href="https://en.wikipedia.org/wiki/United_States">USA</a>. The camera is always facing west, with north toward the right and south toward the left. Although the <a href="https://solar-center.stanford.edu/AO/sunrise.html">Sun always sets in the west</a> in general, it sets furthest to the south of west on the <a href="https://en.wikipedia.org/wiki/December_solstice">December solstice</a>, and furthest north of west on the <a href="https://en.wikipedia.org/wiki/June_solstice">June solstice</a>. Tomorrow is the <a href="https://science.nasa.gov/image-article/apod-2019-december-22-solstice-illuminated-a-year-of-sky/">December solstice</a>, the day of least sunlight in the <a href="https://en.wikipedia.org/wiki/Northern_Hemisphere">Northern Hemisphere</a> and of most sunlight in the <a href="https://science.nasa.gov/image-article/apod-2002-december-22-summer-at-the-south-pole/">Southern Hemisphere</a>. <a href="https://static.boredpanda.com/blog/wp-content/uploads/2017/06/cats-worshiping-sun-2-59310b640b69f__605.jpg">Solar heating</a> and stored energy in the Earth's surface and atmosphere are <a href="https://www.almanac.com/why-february-so-cold">near their lowest</a> during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, <a href="https://www.visualcapitalist.com/changing-daylight-patterns/">daylight hours will now increase</a> every day until June.<br><br><strong>Tomorrow's picture:</strong> galaxy barred
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,39 +49,39 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 19 0030 UTC
+:Issued: 2026 Dec 20 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 19-Dec 21 2026 is 5.00 (NOAA Scale
+The greatest expected 3 hr Kp for Dec 20-Dec 22 2026 is 5.00 (NOAA Scale
 G1).
 
-NOAA Kp index breakdown Dec 19-Dec 21 2026
+NOAA Kp index breakdown Dec 20-Dec 22 2026
 
-             Dec 19       Dec 20       Dec 21
-00-03UT       1.00         3.33         4.67 (G1)    
-03-06UT       2.00         2.33         4.67 (G1)    
-06-09UT       1.67         2.67         3.67         
-09-12UT       1.00         3.33         3.67         
-12-15UT       1.00         3.67         3.67         
-15-18UT       0.67         4.33         3.33         
-18-21UT       0.67         4.67 (G1)    3.33         
-21-00UT       1.67         5.00 (G1)    3.33         
+             Dec 20       Dec 21       Dec 22
+00-03UT       3.33         4.67 (G1)    3.33         
+03-06UT       2.33         4.67 (G1)    3.67         
+06-09UT       2.67         3.67         3.33         
+09-12UT       3.33         3.67         3.00         
+12-15UT       3.67         3.67         3.00         
+15-18UT       4.33         3.33         2.00         
+18-21UT       4.67 (G1)    3.33         2.00         
+21-00UT       5.00 (G1)    3.33         3.33         
 
-Rationale: Periods of G1 (Minor) geomagnetic storming are likely 20-21
-Dec due to the anticipated arrival of the 17 Dec CME.
+Rationale: Periods of G1 (Minor) geomagnetic storming are likely on
+20-21 Dec due to the anticipated arrival of a CME from 17 Dec.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 19-Dec 21 2026
+Solar Radiation Storm Forecast for Dec 20-Dec 22 2026
 
-              Dec 19  Dec 20  Dec 21
+              Dec 20  Dec 21  Dec 22
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,9 +92,9 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 19-Dec 21 2026
+Radio Blackout Forecast for Dec 20-Dec 22 2026
 
-              Dec 19        Dec 20        Dec 21
+              Dec 20        Dec 21        Dec 22
 R1-R2            1%            1%            1%
 R3 or greater    1%            1%            1%
 
