@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Mon, 21 Dec 2026 05:05:00 +0000
-**Title of the image:** NGC 1365: The Great Barred Spiral Galaxy
-**Description for the image:** <strong>Explanation:</strong> Have you heard of<a href="https://ned.ipac.caltech.edu/level5/Sept04/Hubble/Hubble1_3.html"> island universes</a>? They are called galaxies now. The <a href="https://app.astrobin.com/i/3hsxb9">featured image</a> shows foreground stars in the Milky Way, and galaxy  <a href="https://en.wikipedia.org/wiki/NGC_1365">NGC 1365</a>, called the Great Barred Spiral Galaxy, like an <a href="https://science.nasa.gov/image-article/apod-2024-february-1-ngc-1365-majestic-island-universe/">island</a> surrounded by emptier space where <a href="https://www.goodreads.com/quotes/10051531-where-the-stars-are-scattered-thinly-quoted-barr-and-the">the stars are scattered thinly</a>. However, it is not completely isolated, as it is part of the <a href="https://science.nasa.gov/image-article/apod-2023-november-2-the-fornax-cluster-of-galaxies/">Fornax Cluster of Galaxies</a>. The <a href="https://science.nasa.gov/image-article/apod-2026-may-17-ngc-1300-barred-spiral-galaxy/">central bar</a> is easily visible (compare it with the <a href="https://science.nasa.gov/image-article/apod-2026-january-14-m51-the-whirlpool-galaxy/">Whirlpool Galaxy</a>), but this could be a <a href="https://sruk.org.uk/double-barred-galaxies-surprising-common-and-maybe-essential-to-understand-the-evolution-of-our-universe/">double-barred galaxy</a>. The bar drives gas into an accretion disk that feeds and <a href="https://science.nasa.gov/image-article/apod-2025-may-4-spin-up-of-a-supermassive-black-hole/">spins up</a> its central supermassive black hole. <a href="https://astrobites.org/2013/03/07/the-spinning-black-hole-at-the-center-of-ngc-1365/">X-ray observations</a> tell us that this black hole is <a href="https://iopscience.iop.org/article/10.1088/0004-637X/788/1/76">spinning</a> close to the speed of light. More recently, <a href="https://science.nasa.gov/image-article/apod-2026-january-21-barred-spiral-galaxy-ngc-1365-from-webb/">infrared observations</a> pierced through the dust to show details of<a href="https://science.nasa.gov/image-article/apod-2026-april-5-ngc-3310-a-starburst-spiral-galaxy/"> intense star formation</a> at a rate <a href="https://iopscience.iop.org/article/10.3847/2041-8213/acaaae">10 times</a> higher than in our <a href="https://www.astronomy.com/science/ask-astro-how-many-stars-are-born-each-year-in-the-milky-way/">Milky Way</a>.  This galaxy is roughly 60 million <a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/">light-years</a> away from us, a faraway <a href="https://images.unsplash.com/photo-1782153038018-dd59ff0ddd61">island</a> in the cosmic ocean. <br><br><strong>Tomorrow's image:</strong> what's next?
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/
+**Date image released:** Wed, 23 Dec 2026 05:05:00 +0000
+**Title of the image:** The Missing Corpse in SNR G156.2+5.7
+**Description for the image:** <strong>Explanation:</strong> What is at the center of this supernova remnant? Typically, a nearby <a href="https://science.nasa.gov/image-article/apod-2026-january-19-ctb-1-the-medulla-nebula/">supernova remnant</a> (SNR) is discovered with <a href="https://science.nasa.gov/ems/05_radiowaves/">radio</a>. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s <a href="https://science.nasa.gov/ems/09_visiblelight/">visible-light</a> image of SNR G156.2+5.7 required almost 400 hours of exposure. <a href="https://science.nasa.gov/image-article/apod-2025-october-31-ghosts-in-cassiopeia/">Glowing hydrogen</a> creates the red asymmetric bubble, while wisps of <a href="https://www.pas.rochester.edu/~blackman/ast104/ionization.html">ionized</a> oxygen are seen in blue. This SNR’s <a href="https://scixplorer.org/abs/1992A%26A...256..214R/abstract">unusually faint radio signature</a> suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was <a href="https://scixplorer.org/abs/1991A%26A...246L..28P/abstract">discovered</a> by <a href="https://science.nasa.gov/mission/rosat/">ROSAT</a> in <a href="https://science.nasa.gov/ems/11_xrays/">X-rays</a>. Massive stars have powerful <a href="https://esahubble.org/wordbank/stellar-wind/">winds</a> that carve out <a href="https://science.nasa.gov/image-article/apod/apod-2026-july-27-ngc-7635-the-bubble-nebula/">bubbles</a> in interstellar material, like the proposed cavity. Such a star would have exploded in a <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-stellar-explosions/#:~:text=Core%2Dcollapse%20Supernovae">core-collapse supernova</a>, leaving behind a <a href="https://science.nasa.gov/svs/what-is-a-neutron-star/">neutron star</a> or <a href="https://science.nasa.gov/universe/black-holes/">black hole</a>. Neither has been found. Was the central object <a href="https://science.nasa.gov/image-article/apod-2022-october-2-supernova-cannon-expels-pulsar-j0002/">expelled</a>? Does this mean SNR G156.2+5.7 comes from a <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-stellar-explosions/#:~:text=Roberto%20Avila%20(STScI)-,Type%20Ia%20Supernovae,-Astronomers%20think%20a">different type of supernova</a>? Or is there a missing, faint corpse lurking in its center?<br><br><strong>Tomorrow's picture:</strong> lit up like a tree
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,40 +49,40 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 21 1230 UTC
+:Issued: 2026 Dec 23 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 1 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 21-Dec 23 2026 is 3.67 (below NOAA
-Scale levels).
+The greatest expected 3 hr Kp for Dec 23-Dec 25 2026 is 5.00 (NOAA Scale
+G1).
 
-NOAA Kp index breakdown Dec 21-Dec 23 2026
+NOAA Kp index breakdown Dec 23-Dec 25 2026
 
-             Dec 21       Dec 22       Dec 23
-00-03UT       2.33         3.33         2.00         
-03-06UT       2.33         3.67         2.67         
-06-09UT       1.00         3.33         2.00         
-09-12UT       3.67         3.00         2.00         
-12-15UT       3.33         3.00         2.00         
-15-18UT       3.33         2.00         2.00         
-18-21UT       4.67 (G1)    2.00         2.00         
-21-00UT       3.33         3.33         2.33         
+             Dec 23       Dec 24       Dec 25
+00-03UT       0.67         4.33         3.67         
+03-06UT       0.67         5.00 (G1)    2.67         
+06-09UT       1.33         4.33         2.00         
+09-12UT       1.00         2.33         1.67         
+12-15UT       1.67         2.33         2.00         
+15-18UT       1.67         2.67         2.00         
+18-21UT       2.00         2.67         2.33         
+21-00UT       2.33         3.33         2.67         
 
-Rationale: Isolated G1 (Minor) geomagnetic storms are likely late on 21
-Dec due to CME influence. No significant transient or recurrent solar
-wind features are forecast 22-23 Dec.
+Rationale: Isolated G1 (Minor) geomagnetic storms are expected on 24 Dec
+due to the influence of a positive polarity coronal hole high speed
+stream.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 21-Dec 23 2026
+Solar Radiation Storm Forecast for Dec 23-Dec 25 2026
 
-              Dec 21  Dec 22  Dec 23
+              Dec 23  Dec 24  Dec 25
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -93,10 +93,10 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 21-Dec 23 2026
+Radio Blackout Forecast for Dec 23-Dec 25 2026
 
-              Dec 21        Dec 22        Dec 23
-R1-R2            1%            1%            1%
+              Dec 23        Dec 24        Dec 25
+R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected. No
