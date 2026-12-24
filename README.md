@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Wed, 23 Dec 2026 05:05:00 +0000
-**Title of the image:** The Missing Corpse in SNR G156.2+5.7
-**Description for the image:** <strong>Explanation:</strong> What is at the center of this supernova remnant? Typically, a nearby <a href="https://science.nasa.gov/image-article/apod-2026-january-19-ctb-1-the-medulla-nebula/">supernova remnant</a> (SNR) is discovered with <a href="https://science.nasa.gov/ems/05_radiowaves/">radio</a>. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s <a href="https://science.nasa.gov/ems/09_visiblelight/">visible-light</a> image of SNR G156.2+5.7 required almost 400 hours of exposure. <a href="https://science.nasa.gov/image-article/apod-2025-october-31-ghosts-in-cassiopeia/">Glowing hydrogen</a> creates the red asymmetric bubble, while wisps of <a href="https://www.pas.rochester.edu/~blackman/ast104/ionization.html">ionized</a> oxygen are seen in blue. This SNR’s <a href="https://scixplorer.org/abs/1992A%26A...256..214R/abstract">unusually faint radio signature</a> suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was <a href="https://scixplorer.org/abs/1991A%26A...246L..28P/abstract">discovered</a> by <a href="https://science.nasa.gov/mission/rosat/">ROSAT</a> in <a href="https://science.nasa.gov/ems/11_xrays/">X-rays</a>. Massive stars have powerful <a href="https://esahubble.org/wordbank/stellar-wind/">winds</a> that carve out <a href="https://science.nasa.gov/image-article/apod/apod-2026-july-27-ngc-7635-the-bubble-nebula/">bubbles</a> in interstellar material, like the proposed cavity. Such a star would have exploded in a <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-stellar-explosions/#:~:text=Core%2Dcollapse%20Supernovae">core-collapse supernova</a>, leaving behind a <a href="https://science.nasa.gov/svs/what-is-a-neutron-star/">neutron star</a> or <a href="https://science.nasa.gov/universe/black-holes/">black hole</a>. Neither has been found. Was the central object <a href="https://science.nasa.gov/image-article/apod-2022-october-2-supernova-cannon-expels-pulsar-j0002/">expelled</a>? Does this mean SNR G156.2+5.7 comes from a <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-stellar-explosions/#:~:text=Roberto%20Avila%20(STScI)-,Type%20Ia%20Supernovae,-Astronomers%20think%20a">different type of supernova</a>? Or is there a missing, faint corpse lurking in its center?<br><br><strong>Tomorrow's picture:</strong> lit up like a tree
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/
+**Date image released:** Thu, 24 Dec 2026 05:05:00 +0000
+**Title of the image:** A Christmas Tree Star Cluster in X-Rays
+**Description for the image:** <strong>Explanation:</strong> Many lights on the Christmas Tree Star Cluster shine in <a href="https://science.nasa.gov/ems/11_xrays/">X-rays</a>. The <a href="https://chandra.si.edu/photo/2026/winter/more.html#:~:text=3,Christmas%20Tree%20Nebula">featured image</a> shows in <a href="https://science.nasa.gov/ems/04_energytoimage/">false color</a> - green, in this case -  interstellar gas and dust of the star forming region <a href="https://science.nasa.gov/image-article/apod-2025-december-25-unicorn-fox-fur-and-christmas-tree/">NGC 2264</a>, in the constellation of <a href="https://noirlab.edu/public/education/constellations/monoceros/">Monoceros</a>, the <a href="https://images.unsplash.com/photo-1585544313985-f84aac5abf7b">Unicorn</a>.  The colorful ornaments on the tree are <a href="https://science.nasa.gov/image-article/apod-2016-december-24-fox-fur-a-unicorn-and-a-christmas-tree/">young stars</a> with ages from about one to five million years that were observed with <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/chandra/">Chandra X-ray Observatory</a>. (For a comparison, our Sun is about <a href="https://science.nasa.gov/sun/facts/">4.5 billion years old</a>.) The more massive and hotter a <a href="https://science.nasa.gov/universe/stars/types/">star</a> is, the faster it evolves. Among the young stars in <a href="https://science.nasa.gov/image-article/apod-2024-december-24-fox-fur-cone-and-christmas-tree/">NGC 2264</a>, there are <a href="https://lco.global/spacebook/stars/types-stars/">B-type stars</a> hotter than <a href="https://www.astroleague.org/stellar-classifications/">10 thousand kelvins</a>. Some of them <a href="https://en.wikipedia.org/wiki/Asteroseismology">change their brightness</a> periodically over a few days in a pattern that can provide <a href="https://academic.oup.com/mnras/article/551/4/stag1572/8767113">information</a> about their internal composition or <a href="https://science.nasa.gov/image-article/apod-2025-december-5-the-bipolar-jets-of-kx-andromedae/">accretion from a companion star</a>. These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights.<br><br><strong>Tomorrow's image:</strong> a snow angel
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,57 +49,57 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 23 1230 UTC
+:Issued: 2026 Dec 24 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 1 (below NOAA
-Scale levels).
-The greatest expected 3 hr Kp for Dec 23-Dec 25 2026 is 5.00 (NOAA Scale
+The greatest observed 3 hr Kp over the past 24 hours was 5 (NOAA Scale
+G1).
+The greatest expected 3 hr Kp for Dec 24-Dec 26 2026 is 4.67 (NOAA Scale
 G1).
 
-NOAA Kp index breakdown Dec 23-Dec 25 2026
+NOAA Kp index breakdown Dec 24-Dec 26 2026
 
-             Dec 23       Dec 24       Dec 25
-00-03UT       0.67         4.33         3.67         
-03-06UT       0.67         5.00 (G1)    2.67         
-06-09UT       1.33         4.33         2.00         
-09-12UT       1.00         2.33         1.67         
-12-15UT       1.67         2.33         2.00         
-15-18UT       1.67         2.67         2.00         
-18-21UT       2.00         2.67         2.33         
-21-00UT       2.33         3.33         2.67         
+             Dec 24       Dec 25       Dec 26
+00-03UT       4.33         3.67         2.67         
+03-06UT       5.67 (G2)    3.67         3.00         
+06-09UT       5.67 (G2)    2.67         2.33         
+09-12UT       4.33         1.67         2.00         
+12-15UT       4.00         2.00         2.00         
+15-18UT       4.00         2.00         2.33         
+18-21UT       4.67 (G1)    2.33         2.33         
+21-00UT       4.33         2.67         2.33         
 
-Rationale: Isolated G1 (Minor) geomagnetic storms are expected on 24 Dec
-due to the influence of a positive polarity coronal hole high speed
-stream.
+Rationale: Isolated G1 (Minor) geomagnetic storms are expected to
+persist through the rest of 24 Dec due to continuing influence of a
+positive polarity coronal hole high speed stream.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 23-Dec 25 2026
+Solar Radiation Storm Forecast for Dec 24-Dec 26 2026
 
-              Dec 23  Dec 24  Dec 25
+              Dec 24  Dec 25  Dec 26
 S1 or greater    1%      1%      1%
 
-Rationale: No S1 (Minor) or greater solar radiation storms are expected.
-No significant active region activity favorable for radiation storm
-production is forecast.
+Rationale: No S1 (Minor) or greater solar radiation storms are expected
+through 26 Dec. No significant active region activity favorable for
+radiation storm production is forecast.
 
 C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 23-Dec 25 2026
+Radio Blackout Forecast for Dec 24-Dec 26 2026
 
-              Dec 23        Dec 24        Dec 25
+              Dec 24        Dec 25        Dec 26
 R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected. No
-significant active region flare activity is forecast.
+Rationale: No R1 (Minor) or greater radio blackouts are expected through
+26 Dec. No significant active region flare activity is forecast.
 
 ```
