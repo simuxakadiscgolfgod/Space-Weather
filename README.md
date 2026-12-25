@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Thu, 24 Dec 2026 05:05:00 +0000
-**Title of the image:** A Christmas Tree Star Cluster in X-Rays
-**Description for the image:** <strong>Explanation:</strong> Many lights on the Christmas Tree Star Cluster shine in <a href="https://science.nasa.gov/ems/11_xrays/">X-rays</a>. The <a href="https://chandra.si.edu/photo/2026/winter/more.html#:~:text=3,Christmas%20Tree%20Nebula">featured image</a> shows in <a href="https://science.nasa.gov/ems/04_energytoimage/">false color</a> - green, in this case -  interstellar gas and dust of the star forming region <a href="https://science.nasa.gov/image-article/apod-2025-december-25-unicorn-fox-fur-and-christmas-tree/">NGC 2264</a>, in the constellation of <a href="https://noirlab.edu/public/education/constellations/monoceros/">Monoceros</a>, the <a href="https://images.unsplash.com/photo-1585544313985-f84aac5abf7b">Unicorn</a>.  The colorful ornaments on the tree are <a href="https://science.nasa.gov/image-article/apod-2016-december-24-fox-fur-a-unicorn-and-a-christmas-tree/">young stars</a> with ages from about one to five million years that were observed with <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/chandra/">Chandra X-ray Observatory</a>. (For a comparison, our Sun is about <a href="https://science.nasa.gov/sun/facts/">4.5 billion years old</a>.) The more massive and hotter a <a href="https://science.nasa.gov/universe/stars/types/">star</a> is, the faster it evolves. Among the young stars in <a href="https://science.nasa.gov/image-article/apod-2024-december-24-fox-fur-cone-and-christmas-tree/">NGC 2264</a>, there are <a href="https://lco.global/spacebook/stars/types-stars/">B-type stars</a> hotter than <a href="https://www.astroleague.org/stellar-classifications/">10 thousand kelvins</a>. Some of them <a href="https://en.wikipedia.org/wiki/Asteroseismology">change their brightness</a> periodically over a few days in a pattern that can provide <a href="https://academic.oup.com/mnras/article/551/4/stag1572/8767113">information</a> about their internal composition or <a href="https://science.nasa.gov/image-article/apod-2025-december-5-the-bipolar-jets-of-kx-andromedae/">accretion from a companion star</a>. These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights.<br><br><strong>Tomorrow's image:</strong> a snow angel
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/
+**Date image released:** Fri, 25 Dec 2026 05:05:00 +0000
+**Title of the image:** Star Forming Region S106: The Celestial Snow Angel
+**Description for the image:** <strong>Explanation:</strong> How does an <a href="https://science.nasa.gov/image-article/apod-2026-may-19-ngc-2170-the-angel-nebula/">angel</a> <a href="https://www.youtube.com/watch?v=x-b1-n7hYAk&amp;t=349s">get its wings</a>? In this case, it all starts with a star. The <a href="https://chandra.si.edu/photo/2026/winter/more.html#:~:text=4,Snow%20Angel">featured image</a> shows a <a href="https://science.nasa.gov/asset/hubble/3d-look-at-a-star-forming-region/">star forming region</a> called <a href="https://science.nasa.gov/image-article/apod-2026-october-2-the-complete-sharpless-catalog-313-nebulae/">Sharpless</a> 2-106 (<a href="https://science.nasa.gov/image-article/apod-2020-march-25-star-forming-region-s106/">S106</a>), observed in <a href="https://science.nasa.gov/ems/09_visiblelight/">visible light</a> by <a href="https://www.nasa.gov/">NASA</a>’s <a href="https://science.nasa.gov/mission/hubble/">Hubble Space Telescope</a> and the <a href="https://subarutelescope.org/en/">Subaru Telescope</a> in <a href="https://science.nasa.gov/earth/earth-observatory/hawaiian-islands/">Hawaii</a> (shown in red, brown, and blue). The purple dots are <a href="https://science.nasa.gov/ems/11_xrays/">X-ray</a> sources observed with NASA's <a href="https://science.nasa.gov/mission/chandra/">Chandra X-ray Observatory</a>. At the center there is a massive, hot star called <a href="https://subarutelescope.org/old/Pressrelease/2001/02/13/index.html">IRS4 (Infrared Source 4)</a>. It has about 20 times the mass of our sun, lies at a distance of approximately 2000 <a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/">light-years</a> from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and <a href="https://academic.oup.com/mnras/article/499/3/3214/5917424">turn into a neutron star or a black hole</a>. For now, the <a href="https://science.nasa.gov/ems/10_ultravioletwaves/">ultraviolet light</a> of this star <a href="https://en.wikipedia.org/wiki/Ionization">ionizes</a> the gas around it, which shines as an <a href="https://science.nasa.gov/universe/stories/quick-reads/decoding-nebulae/">emission nebula</a>, shaping the <a href="https://www.historytoday.com/archive/history-matters/how-angels-found-their-wings">wings</a> of the Celestial Snow Angel. <br><br><strong>Tomorrow's image:</strong> nuit étoilée
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,57 +49,57 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 24 1230 UTC
+:Issued: 2026 Dec 25 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 5 (NOAA Scale
-G1).
-The greatest expected 3 hr Kp for Dec 24-Dec 26 2026 is 4.67 (NOAA Scale
-G1).
+The greatest observed 3 hr Kp over the past 24 hours was 6 (NOAA Scale
+G2).
+The greatest expected 3 hr Kp for Dec 25-Dec 27 2026 is 4.00 (below NOAA
+Scale levels).
 
-NOAA Kp index breakdown Dec 24-Dec 26 2026
+NOAA Kp index breakdown Dec 25-Dec 27 2026
 
-             Dec 24       Dec 25       Dec 26
-00-03UT       4.33         3.67         2.67         
-03-06UT       5.67 (G2)    3.67         3.00         
-06-09UT       5.67 (G2)    2.67         2.33         
-09-12UT       4.33         1.67         2.00         
-12-15UT       4.00         2.00         2.00         
-15-18UT       4.00         2.00         2.33         
-18-21UT       4.67 (G1)    2.33         2.33         
-21-00UT       4.33         2.67         2.33         
+             Dec 25       Dec 26       Dec 27
+00-03UT       3.33         2.67         2.00         
+03-06UT       2.67         3.00         3.67         
+06-09UT       3.33         2.33         1.67         
+09-12UT       4.00         2.00         0.67         
+12-15UT       2.67         2.00         0.67         
+15-18UT       2.33         2.33         1.00         
+18-21UT       2.33         2.33         3.67         
+21-00UT       2.33         2.33         2.67         
 
-Rationale: Isolated G1 (Minor) geomagnetic storms are expected to
-persist through the rest of 24 Dec due to continuing influence of a
-positive polarity coronal hole high speed stream.
+Rationale: No G1 (Minor) or greater geomagnetic storms are expected
+through 27 Dec, as the influence of the positive polarity coronal hole
+high speed stream diminish, though there is potential for a weak
+glancing blow of a CME that left the Sun on 23 Dec on 27 Dec.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 24-Dec 26 2026
+Solar Radiation Storm Forecast for Dec 25-Dec 27 2026
 
-              Dec 24  Dec 25  Dec 26
+              Dec 25  Dec 26  Dec 27
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected
-through 26 Dec. No significant active region activity favorable for
-radiation storm production is forecast.
+through 27 Dec.
 
 C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 24-Dec 26 2026
+Radio Blackout Forecast for Dec 25-Dec 27 2026
 
-              Dec 24        Dec 25        Dec 26
-R1-R2            5%            5%            5%
+              Dec 25        Dec 26        Dec 27
+R1-R2            5%            5%           10%
 R3 or greater    1%            1%            1%
 
 Rationale: No R1 (Minor) or greater radio blackouts are expected through
-26 Dec. No significant active region flare activity is forecast.
+27 Dec.
 
 ```
