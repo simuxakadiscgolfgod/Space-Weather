@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Sat, 26 Dec 2026 05:05:00 +0000
-**Title of the image:** Starry Night by Jean-François Millet
-**Description for the image:** <strong>Explanation:</strong> <a href="http://interactive.britishart.yale.edu/critique-of-reason/394/starry-night">An atmospheric nocturnal landscape from around 1850</a>, this oil painting is the work of <a href="https://www.theartstory.org/artist/millet-jean-francois/">French artist Jean-François Millet</a>.  It features a dramatic and <a href="https://en.wikipedia.org/wiki/Starry_Night_(Millet)#Composition">astronomical dark night sky </a>with <a href="https://scixplorer.org/abs/1988JRASC..82..349B/abstract">shooting stars</a>, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.  Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside.  <a href="https://m.xkcd.com/3338/">The path leads</a> toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His <em>Starry Night</em><a href="https://scixplorer.org/abs/1988JRASC..82..349B/abstract"> </a>was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century <a href="https://nightsky.jpl.nasa.gov/news-display.cfm?News_ID=745">light pollution</a> from Paris, the original <a href="https://www.guggenheim-bilbao.eus/en/did-you-know/paris-city-of-light">City of Light</a>.  Millet wrote to his brother, "If only you knew how beautiful the night is ... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed." Later, Dutch artist Vincent van Gogh, an admirer of Millet's work, <a href="https://science.nasa.gov/apod/?date=191023">painted</a> two moving <a href="https://science.nasa.gov/apod/?date=260619">starry nights</a>.<br><br><strong>Tomorrow's picture:</strong> meteor rain
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/
+**Date image released:** Sun, 27 Dec 2026 05:05:00 +0000
+**Title of the image:** Geminid Meteors over the Mangyu Waterfall
+**Description for the image:** <strong>Explanation:</strong> Meteors have been flowing out from the <a href="https://en.wikipedia.org/wiki/Gemini_(constellation)">constellation Gemini</a>. This was expected, as mid-December is the time of the yearly <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminid Meteor Shower</a>. Pictured here, over a hundred meteors were caught in <a href="https://static8.depositphotos.com/1479497/941/i/380/depositphotos_9415227-stock-photo-cat-near-calculator.jpg">successively added</a> exposures taken over the night of December 14 and 15 before the Mangyu <a href="https://science.nasa.gov/image-article/apod-2026-august-27-colorful-aurora-over-an-icelandic-waterfall/">Waterfall</a> in <a href="https://youtu.be/ZBw22uYatoA">Yunnan Province</a>, <a href="https://en.wikipedia.org/wiki/China">China</a>. The <a href="https://science.nasa.gov/image-article/apod-2010-december-26-sideways-orion-over-snowy-ireland/">constellation of Orion</a> is visible on the lower left, while the <a href="https://science.nasa.gov/image-article/apod-2026-july-6-dueling-bands-over-the-atacama-desert/">faint band</a> of our <a href="https://science.nasa.gov/resource/the-milky-way-galaxy/">Milky Way galaxy</a> runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the <a href="https://en.wikipedia.org/wiki/Radiant_(meteor_shower)">radiant</a> toward the bright stars <a href="https://globeatnight.org/constellation/gemini/">Pollux and Castor</a> near the center of the top of the image center. The <a href="https://science.nasa.gov/apod/?date=ap191213">Geminid meteors</a> started as sand sized bits expelled from asteroid <a href="https://en.wikipedia.org/wiki/3200_Phaethon">3200</a> <a href="https://science.nasa.gov/apod/?date=ap241212">Phaethon</a> during its elliptical orbit through the inner <a href="https://science.nasa.gov/solar-system/">Solar System</a>.<br><br><strong>APOD Submissions Gallery:</strong> <a href="https://www.facebook.com/media/set/?set=a.1170375589024350&amp;type=3">Geminids 2026</a><br><strong>Jigsaw Challenge:</strong> <a href="https://www.scigames.org/apps/webjigsaw2/index.php">Astronomy Puzzle of the Day</a><br><strong>Tomorrow's picture:</strong> <a href="https://apod.com/fap/ap261228.html">a galaxy forms</a>
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 26 1230 UTC
+:Issued: 2026 Dec 27 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 26-Dec 28 2026 is 3.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 27-Dec 29 2026 is 3.67 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 26-Dec 28 2026
+NOAA Kp index breakdown Dec 27-Dec 29 2026
 
-             Dec 26       Dec 27       Dec 28
-00-03UT       1.00         2.00         2.33         
-03-06UT       1.00         3.67         2.67         
-06-09UT       1.33         1.67         2.67         
-09-12UT       1.00         0.67         2.00         
-12-15UT       2.00         0.67         1.00         
-15-18UT       2.33         1.00         1.67         
-18-21UT       3.00         3.67         2.00         
-21-00UT       2.67         2.67         2.33         
+             Dec 27       Dec 28       Dec 29
+00-03UT       1.33         2.33         1.67         
+03-06UT       1.33         2.67         1.67         
+06-09UT       1.33         2.67         1.67         
+09-12UT       1.33         2.00         1.33         
+12-15UT       2.00         1.00         0.67         
+15-18UT       2.33         1.67         0.67         
+18-21UT       3.00         2.00         1.67         
+21-00UT       3.67         2.33         1.67         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 26-Dec 28 2026
+Solar Radiation Storm Forecast for Dec 27-Dec 29 2026
 
-              Dec 26  Dec 27  Dec 28
+              Dec 27  Dec 28  Dec 29
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,9 +92,9 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 26-Dec 28 2026
+Radio Blackout Forecast for Dec 27-Dec 29 2026
 
-              Dec 26        Dec 27        Dec 28
+              Dec 27        Dec 28        Dec 29
 R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
