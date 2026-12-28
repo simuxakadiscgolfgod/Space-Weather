@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Sun, 27 Dec 2026 05:05:00 +0000
-**Title of the image:** Geminid Meteors over the Mangyu Waterfall
-**Description for the image:** <strong>Explanation:</strong> Meteors have been flowing out from the <a href="https://en.wikipedia.org/wiki/Gemini_(constellation)">constellation Gemini</a>. This was expected, as mid-December is the time of the yearly <a href="https://science.nasa.gov/solar-system/meteors-meteorites/geminids/">Geminid Meteor Shower</a>. Pictured here, over a hundred meteors were caught in <a href="https://static8.depositphotos.com/1479497/941/i/380/depositphotos_9415227-stock-photo-cat-near-calculator.jpg">successively added</a> exposures taken over the night of December 14 and 15 before the Mangyu <a href="https://science.nasa.gov/image-article/apod-2026-august-27-colorful-aurora-over-an-icelandic-waterfall/">Waterfall</a> in <a href="https://youtu.be/ZBw22uYatoA">Yunnan Province</a>, <a href="https://en.wikipedia.org/wiki/China">China</a>. The <a href="https://science.nasa.gov/image-article/apod-2010-december-26-sideways-orion-over-snowy-ireland/">constellation of Orion</a> is visible on the lower left, while the <a href="https://science.nasa.gov/image-article/apod-2026-july-6-dueling-bands-over-the-atacama-desert/">faint band</a> of our <a href="https://science.nasa.gov/resource/the-milky-way-galaxy/">Milky Way galaxy</a> runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the <a href="https://en.wikipedia.org/wiki/Radiant_(meteor_shower)">radiant</a> toward the bright stars <a href="https://globeatnight.org/constellation/gemini/">Pollux and Castor</a> near the center of the top of the image center. The <a href="https://science.nasa.gov/apod/?date=ap191213">Geminid meteors</a> started as sand sized bits expelled from asteroid <a href="https://en.wikipedia.org/wiki/3200_Phaethon">3200</a> <a href="https://science.nasa.gov/apod/?date=ap241212">Phaethon</a> during its elliptical orbit through the inner <a href="https://science.nasa.gov/solar-system/">Solar System</a>.<br><br><strong>APOD Submissions Gallery:</strong> <a href="https://www.facebook.com/media/set/?set=a.1170375589024350&amp;type=3">Geminids 2026</a><br><strong>Jigsaw Challenge:</strong> <a href="https://www.scigames.org/apps/webjigsaw2/index.php">Astronomy Puzzle of the Day</a><br><strong>Tomorrow's picture:</strong> <a href="https://apod.com/fap/ap261228.html">a galaxy forms</a>
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/
+**Date image released:** Mon, 28 Dec 2026 05:05:00 +0000
+**Title of the image:** Moon Corona, Halo, and Arcs over Manitoba
+**Description for the image:** <strong>Explanation:</strong> Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, <a href="https://science.nasa.gov/learn/basics-of-space-flight/chapter6-6/">refraction</a>, <a href="https://science.nasa.gov/apod/?date=191022.html">reflection</a>, and even <a href="https://science.nasa.gov/ems/03_behaviors/">diffraction</a> of moonlight from millions of falling ice crystals turned the <a href="https://science.nasa.gov/image-article/apod-2024-september-15-find-the-man-in-the-moon/">familiar icon of our Moon</a> into a <a href="https://science.nasa.gov/image-article/apod-2021-december-28-sun-halo-over-sweden/">menagerie of other-worldly halos and arcs</a>. The <a href="https://www.facebook.com/photo.php?fbid=1046225582414850&amp;set=pb.100045037146608.-2207520000&amp;type=3">featured scene</a> was captured with three combined exposures in 2020 on a cold winter morning in <a href="https://en.wikipedia.org/wiki/Manitoba">Manitoba</a>, <a href="https://en.wikipedia.org/wiki/Canada">Canada</a>. The <a href="https://science.nasa.gov/image-article/apod-2025-november-12-a-super-lunar-corona/">colorful rings</a> are a <a href="https://science.nasa.gov/apod/?date=ap160111.html">corona</a> caused by <a href="https://en.wikipedia.org/wiki/Diffraction">diffraction</a> by small drops of water or ice near the direction of the <a href="https://science.nasa.gov/moon/">Moon</a>. Outside of that, a <a href="https://cloudatlas.wmo.int/en/22-halo.html">22-degree halo</a> was created by moonlight refracting through six-sided cylindrical <a href="https://de.wikipedia.org/wiki/Datei:Hexagonal_Ice_Crystals.svg">ice crystals</a>. To the sides are <a href="https://en.wikipedia.org/wiki/Moon_dog">moon dogs</a>, caused by light refracting through thin, flat, <a href="https://de.wikipedia.org/wiki/Datei:Hexagonal_Ice_Crystals.svg">six-sided ice platelets</a> as they flittered toward the ground. Visible at the top and bottom of the <a href="https://science.nasa.gov/apod/?date=ap150403.html">22-degree halo</a> are upper and lower <a href="https://cloudatlas.wmo.int/en/tangent-arc.html">tangent arcs</a>, created by moonlight refracting through nearly horizontal <a href="https://en.wikipedia.org/wiki/Hexagon">hexagon</a>al ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ZmEjU6KI_t6If9Gheru9Z8j7vZXEPoarsmeRuF_A8A&amp;s=10">disappeared</a>, the sky had returned to normal -- with the exception of a <a href="https://science.nasa.gov/apod/?date=ap090611.html">single faint moon dog</a>.<br><br><strong>Jigsaw Challenge:</strong> <a href="https://www.scigames.org/apps/webjigsaw2/index.php">Astronomy Puzzle of the Day</a><br><strong>Tomorrow's picture:</strong> more moons
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,27 +49,27 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 27 1230 UTC
+:Issued: 2026 Dec 28 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 27-Dec 29 2026 is 3.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 28-Dec 30 2026 is 1.67 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 27-Dec 29 2026
+NOAA Kp index breakdown Dec 28-Dec 30 2026
 
-             Dec 27       Dec 28       Dec 29
-00-03UT       1.33         2.33         1.67         
-03-06UT       1.33         2.67         1.67         
-06-09UT       1.33         2.67         1.67         
-09-12UT       1.33         2.00         1.33         
-12-15UT       2.00         1.00         0.67         
-15-18UT       2.33         1.67         0.67         
-18-21UT       3.00         2.00         1.67         
-21-00UT       3.67         2.33         1.67         
+             Dec 28       Dec 29       Dec 30
+00-03UT       1.00         1.67         1.67         
+03-06UT       1.33         1.67         1.33         
+06-09UT       0.67         1.67         1.33         
+09-12UT       1.33         1.33         1.33         
+12-15UT       1.33         0.67         1.67         
+15-18UT       1.33         0.67         1.33         
+18-21UT       1.67         1.67         1.67         
+21-00UT       1.67         1.67         1.33         
 
 Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
 significant transient or recurrent solar wind features are forecast.
@@ -79,9 +79,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 27-Dec 29 2026
+Solar Radiation Storm Forecast for Dec 28-Dec 30 2026
 
-              Dec 27  Dec 28  Dec 29
+              Dec 28  Dec 29  Dec 30
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,9 +92,9 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 27-Dec 29 2026
+Radio Blackout Forecast for Dec 28-Dec 30 2026
 
-              Dec 27        Dec 28        Dec 29
+              Dec 28        Dec 29        Dec 30
 R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
