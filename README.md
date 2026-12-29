@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Mon, 28 Dec 2026 05:05:00 +0000
-**Title of the image:** Moon Corona, Halo, and Arcs over Manitoba
-**Description for the image:** <strong>Explanation:</strong> Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, <a href="https://science.nasa.gov/learn/basics-of-space-flight/chapter6-6/">refraction</a>, <a href="https://science.nasa.gov/apod/?date=191022.html">reflection</a>, and even <a href="https://science.nasa.gov/ems/03_behaviors/">diffraction</a> of moonlight from millions of falling ice crystals turned the <a href="https://science.nasa.gov/image-article/apod-2024-september-15-find-the-man-in-the-moon/">familiar icon of our Moon</a> into a <a href="https://science.nasa.gov/image-article/apod-2021-december-28-sun-halo-over-sweden/">menagerie of other-worldly halos and arcs</a>. The <a href="https://www.facebook.com/photo.php?fbid=1046225582414850&amp;set=pb.100045037146608.-2207520000&amp;type=3">featured scene</a> was captured with three combined exposures in 2020 on a cold winter morning in <a href="https://en.wikipedia.org/wiki/Manitoba">Manitoba</a>, <a href="https://en.wikipedia.org/wiki/Canada">Canada</a>. The <a href="https://science.nasa.gov/image-article/apod-2025-november-12-a-super-lunar-corona/">colorful rings</a> are a <a href="https://science.nasa.gov/apod/?date=ap160111.html">corona</a> caused by <a href="https://en.wikipedia.org/wiki/Diffraction">diffraction</a> by small drops of water or ice near the direction of the <a href="https://science.nasa.gov/moon/">Moon</a>. Outside of that, a <a href="https://cloudatlas.wmo.int/en/22-halo.html">22-degree halo</a> was created by moonlight refracting through six-sided cylindrical <a href="https://de.wikipedia.org/wiki/Datei:Hexagonal_Ice_Crystals.svg">ice crystals</a>. To the sides are <a href="https://en.wikipedia.org/wiki/Moon_dog">moon dogs</a>, caused by light refracting through thin, flat, <a href="https://de.wikipedia.org/wiki/Datei:Hexagonal_Ice_Crystals.svg">six-sided ice platelets</a> as they flittered toward the ground. Visible at the top and bottom of the <a href="https://science.nasa.gov/apod/?date=ap150403.html">22-degree halo</a> are upper and lower <a href="https://cloudatlas.wmo.int/en/tangent-arc.html">tangent arcs</a>, created by moonlight refracting through nearly horizontal <a href="https://en.wikipedia.org/wiki/Hexagon">hexagon</a>al ice cylinders. A few minutes later, from a field just off the road to work, the halo and arcs had <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ZmEjU6KI_t6If9Gheru9Z8j7vZXEPoarsmeRuF_A8A&amp;s=10">disappeared</a>, the sky had returned to normal -- with the exception of a <a href="https://science.nasa.gov/apod/?date=ap090611.html">single faint moon dog</a>.<br><br><strong>Jigsaw Challenge:</strong> <a href="https://www.scigames.org/apps/webjigsaw2/index.php">Astronomy Puzzle of the Day</a><br><strong>Tomorrow's picture:</strong> more moons
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/
+**Date image released:** Tue, 29 Dec 2026 05:05:00 +0000
+**Title of the image:** The Rings and Moons of Uranus
+**Description for the image:** <strong>Explanation:</strong> “<a href="https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/2/2/">O, swear not by the moon, the inconstant moon</a>,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our <a href="https://science.nasa.gov/image-article/apod-2025-october-4-the-rotating-moon/">Moon</a> change <a href="https://science.nasa.gov/moon/moon-phases/">phase</a> as it orbits the Earth, moons are more consistent than Juliet realizes. <a href="https://esawebb.org/images/weic2332a/">Today’s image</a>, taken by the <a href="https://science.nasa.gov/mission/webb/">James Webb Space Telescope</a>, shows <a href="https://science.nasa.gov/image-article/apod-2026-march-12-a-near-full-rotation-of-uranus/">Uranus</a> surrounded by its <a href="https://science.nasa.gov/missions/webb/nasas-webb-scores-another-ringed-world-with-new-image-of-uranus/">vertical rings</a> and nine of its <a href="https://science.nasa.gov/uranus/moons/facts/">twenty-nine moons</a> in <a href="https://www.youtube.com/watch?v=zmiU5tJRJd4">infrared light</a>. Most of Uranus’s moons are named for characters from <a href="https://www.folger.edu/podcasts/shakespeare-unlimited/shakespearean-moons-uranus/">Shakespeare</a> and <a href="https://www.poetryfoundation.org/poets/alexander-pope">Alexander Pope</a>. The <a href="https://science.nasa.gov/image-article/apod-2023-december-29-shakespeare-in-space/">moons around Uranus</a>, our Moon around Earth, and planets around stars all move according to <a href="https://science.nasa.gov/solar-system/orbits-and-keplers-laws/">Kepler’s three laws of planetary motion</a>. <a href="https://physicsfundamentals.org/blog/keplers-laws">These laws</a> describe the shapes of stable orbits and how orbital speed and period depend on distance. <a href="https://www.schoolsobservatory.org/learn/history/biographies/kepler">Johannes Kepler</a> established <a href="https://phet.colorado.edu/tg/simulations/keplers-laws">his three laws</a> from from <a href="https://www2.hao.ucar.edu/education/scientists/tycho-brahe-1546-1601">Tycho Brahe</a>’s observations of the motion of <a href="https://science.nasa.gov/image-article/apod-2025-september-14-planets-of-the-solar-system-tilts-and-spins/">Solar System planets</a>, and <a href="https://www.newtonproject.ox.ac.uk/">Isaac Newton</a> later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?<br><br><strong>Tomorrow's picture:</strong> shine bright like a meteor
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,39 +49,38 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 28 1230 UTC
+:Issued: 2026 Dec 29 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
-The greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA
+The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 28-Dec 30 2026 is 1.67 (below NOAA
+The greatest expected 3 hr Kp for Dec 29-Dec 31 2026 is 4.00 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 28-Dec 30 2026
+NOAA Kp index breakdown Dec 29-Dec 31 2026
 
-             Dec 28       Dec 29       Dec 30
-00-03UT       1.00         1.67         1.67         
-03-06UT       1.33         1.67         1.33         
-06-09UT       0.67         1.67         1.33         
-09-12UT       1.33         1.33         1.33         
-12-15UT       1.33         0.67         1.67         
-15-18UT       1.33         0.67         1.33         
-18-21UT       1.67         1.67         1.67         
-21-00UT       1.67         1.67         1.33         
+             Dec 29       Dec 30       Dec 31
+00-03UT       2.00         1.67         2.33         
+03-06UT       3.67         1.33         2.67         
+06-09UT       4.00         1.33         2.67         
+09-12UT       1.67         1.33         2.33         
+12-15UT       4.67 (G1)    1.67         2.33         
+15-18UT       0.67         1.33         2.33         
+18-21UT       1.67         1.67         2.33         
+21-00UT       1.67         1.33         2.00         
 
-Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
-significant transient or recurrent solar wind features are forecast.
+Rationale: G1 (Minor) geomagnetic storms are expected on 29 Dec.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 28-Dec 30 2026
+Solar Radiation Storm Forecast for Dec 29-Dec 31 2026
 
-              Dec 28  Dec 29  Dec 30
+              Dec 29  Dec 30  Dec 31
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -92,13 +91,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 28-Dec 30 2026
+Radio Blackout Forecast for Dec 29-Dec 31 2026
 
-              Dec 28        Dec 29        Dec 30
-R1-R2            5%            5%            5%
+              Dec 29        Dec 30        Dec 31
+R1-R2           15%           15%           15%
 R3 or greater    1%            1%            1%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected. No
-significant active region flare activity is forecast.
+Rationale: There is a slight chance for R1 (Minor) or greater radio
+blackouts all three days.
 
 ```
