@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Tue, 29 Dec 2026 05:05:00 +0000
-**Title of the image:** The Rings and Moons of Uranus
-**Description for the image:** <strong>Explanation:</strong> “<a href="https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/2/2/">O, swear not by the moon, the inconstant moon</a>,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our <a href="https://science.nasa.gov/image-article/apod-2025-october-4-the-rotating-moon/">Moon</a> change <a href="https://science.nasa.gov/moon/moon-phases/">phase</a> as it orbits the Earth, moons are more consistent than Juliet realizes. <a href="https://esawebb.org/images/weic2332a/">Today’s image</a>, taken by the <a href="https://science.nasa.gov/mission/webb/">James Webb Space Telescope</a>, shows <a href="https://science.nasa.gov/image-article/apod-2026-march-12-a-near-full-rotation-of-uranus/">Uranus</a> surrounded by its <a href="https://science.nasa.gov/missions/webb/nasas-webb-scores-another-ringed-world-with-new-image-of-uranus/">vertical rings</a> and nine of its <a href="https://science.nasa.gov/uranus/moons/facts/">twenty-nine moons</a> in <a href="https://www.youtube.com/watch?v=zmiU5tJRJd4">infrared light</a>. Most of Uranus’s moons are named for characters from <a href="https://www.folger.edu/podcasts/shakespeare-unlimited/shakespearean-moons-uranus/">Shakespeare</a> and <a href="https://www.poetryfoundation.org/poets/alexander-pope">Alexander Pope</a>. The <a href="https://science.nasa.gov/image-article/apod-2023-december-29-shakespeare-in-space/">moons around Uranus</a>, our Moon around Earth, and planets around stars all move according to <a href="https://science.nasa.gov/solar-system/orbits-and-keplers-laws/">Kepler’s three laws of planetary motion</a>. <a href="https://physicsfundamentals.org/blog/keplers-laws">These laws</a> describe the shapes of stable orbits and how orbital speed and period depend on distance. <a href="https://www.schoolsobservatory.org/learn/history/biographies/kepler">Johannes Kepler</a> established <a href="https://phet.colorado.edu/tg/simulations/keplers-laws">his three laws</a> from from <a href="https://www2.hao.ucar.edu/education/scientists/tycho-brahe-1546-1601">Tycho Brahe</a>’s observations of the motion of <a href="https://science.nasa.gov/image-article/apod-2025-september-14-planets-of-the-solar-system-tilts-and-spins/">Solar System planets</a>, and <a href="https://www.newtonproject.ox.ac.uk/">Isaac Newton</a> later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?<br><br><strong>Tomorrow's picture:</strong> shine bright like a meteor
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/
+**Date image released:** Wed, 30 Dec 2026 05:05:00 +0000
+**Title of the image:** Geminids Above the Road to a New Year
+**Description for the image:** <strong>Explanation:</strong> How does the Earth shower? Today's composite picture captures the <a href="https://www.planetary.org/articles/your-guide-meteor-shower">Geminids Meteor Shower</a> streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by <a href="https://science.nasa.gov/image-article/apod/apod-2026-august-24-comet-220p-in-outburst/">comets</a> and <a href="https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/">asteroids</a>. For the Geminids, the parent body is asteroid <a href="https://www.nasa.gov/solar-system/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/">3200 Phaethon</a>. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the <a href="https://science.nasa.gov/image-article/apod-2022-april-25-the-great-nebula-in-carina/">Carina Nebula</a> and the <a href="https://science.nasa.gov/image-article/apod-2025-july-2-milky-way-through-otago-spires/">Milky Way</a> add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles <a href="https://science.nasa.gov/sun/what-is-the-solar-wind/">from the Sun</a>, <a href="https://news.uchicago.edu/explainer/what-are-cosmic-rays">cosmic rays</a> from supernovas and black holes, and heaps of <a href="https://neutrinos.fnal.gov/whats-a-neutrino/">neutrinos</a> from <a href="https://neutrinos.fnal.gov/sources/">many sources</a>. Look for more meteor showers in the New Year! The <a href="https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/">Quadrantids</a> will peak <a href="https://www.amsmeteors.org/calendar/">around January 3rd</a> with limited interference from moonlight.<br><br><strong>Tomorrow's picture:</strong> 2026 Launch Wrapped
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,7 +49,7 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 29 1230 UTC
+:Issued: 2026 Dec 30 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
@@ -59,9 +59,9 @@ Scale levels).
 The greatest expected 3 hr Kp for Dec 29-Dec 31 2026 is 4.00 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 29-Dec 31 2026
+NOAA Kp index breakdown Dec 30-Jan 01 2027
 
-             Dec 29       Dec 30       Dec 31
+             Dec 30       Dec 31       Jan 01
 00-03UT       2.00         1.67         2.33         
 03-06UT       3.67         1.33         2.67         
 06-09UT       4.00         1.33         2.67         
@@ -78,9 +78,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 29-Dec 31 2026
+Solar Radiation Storm Forecast for Dec 30-Jan 01 2027
 
-              Dec 29  Dec 30  Dec 31
+              Dec 30  Dec 31  Jan 01
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -91,9 +91,9 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 29-Dec 31 2026
+Radio Blackout Forecast for Dec 30-Jan 01 2027
 
-              Dec 29        Dec 30        Dec 31
+              Dec 30        Dec 31        Jan 01
 R1-R2           15%           15%           15%
 R3 or greater    1%            1%            1%
 

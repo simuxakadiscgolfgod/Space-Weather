@@ -1,6 +1,6 @@
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 29 1230 UTC
+:Issued: 2026 Dec 30 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
@@ -10,9 +10,9 @@ Scale levels).
 The greatest expected 3 hr Kp for Dec 29-Dec 31 2026 is 4.00 (below NOAA
 Scale levels).
 
-NOAA Kp index breakdown Dec 29-Dec 31 2026
+NOAA Kp index breakdown Dec 30-Jan 01 2027
 
-             Dec 29       Dec 30       Dec 31
+             Dec 30       Dec 31       Jan 01
 00-03UT       2.00         1.67         2.33         
 03-06UT       3.67         1.33         2.67         
 06-09UT       4.00         1.33         2.67         
@@ -29,9 +29,9 @@ B. NOAA Solar Radiation Activity Observation and Forecast
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 29-Dec 31 2026
+Solar Radiation Storm Forecast for Dec 30-Jan 01 2027
 
-              Dec 29  Dec 30  Dec 31
+              Dec 30  Dec 31  Jan 01
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -42,9 +42,9 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 29-Dec 31 2026
+Radio Blackout Forecast for Dec 30-Jan 01 2027
 
-              Dec 29        Dec 30        Dec 31
+              Dec 30        Dec 31        Jan 01
 R1-R2           15%           15%           15%
 R3 or greater    1%            1%            1%
 
