@@ -1,37 +1,38 @@
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 30 1230 UTC
+:Issued: 2026 Dec 31 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 29-Dec 31 2026 is 4.00 (below NOAA
-Scale levels).
+The greatest expected 3 hr Kp for Dec 31-Jan 02 2027 is 5.00 (NOAA Scale
+G1).
 
-NOAA Kp index breakdown Dec 30-Jan 01 2027
+NOAA Kp index breakdown Dec 31-Jan 02 2027
 
-             Dec 30       Dec 31       Jan 01
-00-03UT       2.00         1.67         2.33         
-03-06UT       3.67         1.33         2.67         
-06-09UT       4.00         1.33         2.67         
-09-12UT       1.67         1.33         2.33         
-12-15UT       4.67 (G1)    1.67         2.33         
-15-18UT       0.67         1.33         2.33         
-18-21UT       1.67         1.67         2.33         
-21-00UT       1.67         1.33         2.00         
+             Dec 31       Jan 01       Jan 02
+00-03UT       3.33         4.33         3.33         
+03-06UT       3.33         5.00 (G1)    2.67         
+06-09UT       2.33         4.33         2.33         
+09-12UT       3.67         3.67         1.67         
+12-15UT       2.33         2.33         2.33         
+15-18UT       2.33         2.33         2.33         
+18-21UT       2.33         2.00         2.00         
+21-00UT       4.00         2.33         2.00         
 
-Rationale: G1 (Minor) geomagnetic storms are expected on 29 Dec.
+Rationale: G1 (Minor) or greater geomagnetic storms are likely on 31 Dec
+- 01 Jan in response to CH HSS influences.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 30-Jan 01 2027
+Solar Radiation Storm Forecast for Dec 31-Jan 02 2027
 
-              Dec 30  Dec 31  Jan 01
+              Dec 31  Jan 01  Jan 02
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -42,13 +43,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 30-Jan 01 2027
+Radio Blackout Forecast for Dec 31-Jan 02 2027
 
-              Dec 30        Dec 31        Jan 01
-R1-R2           15%           15%           15%
+              Dec 31        Jan 01        Jan 02
+R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
-Rationale: There is a slight chance for R1 (Minor) or greater radio
-blackouts all three days.
+Rationale: No R1 (Minor) or greater radio blackouts are expected. No
+significant active region flare activity is forecast.
 
 ```

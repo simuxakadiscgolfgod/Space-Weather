@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Wed, 30 Dec 2026 05:05:00 +0000
-**Title of the image:** Geminids Above the Road to a New Year
-**Description for the image:** <strong>Explanation:</strong> How does the Earth shower? Today's composite picture captures the <a href="https://www.planetary.org/articles/your-guide-meteor-shower">Geminids Meteor Shower</a> streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by <a href="https://science.nasa.gov/image-article/apod/apod-2026-august-24-comet-220p-in-outburst/">comets</a> and <a href="https://science.nasa.gov/image-article/apod-2026-june-30-unusually-smooth-sections-of-asteroid-itokawa/">asteroids</a>. For the Geminids, the parent body is asteroid <a href="https://www.nasa.gov/solar-system/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/">3200 Phaethon</a>. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the <a href="https://science.nasa.gov/image-article/apod-2022-april-25-the-great-nebula-in-carina/">Carina Nebula</a> and the <a href="https://science.nasa.gov/image-article/apod-2025-july-2-milky-way-through-otago-spires/">Milky Way</a> add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles <a href="https://science.nasa.gov/sun/what-is-the-solar-wind/">from the Sun</a>, <a href="https://news.uchicago.edu/explainer/what-are-cosmic-rays">cosmic rays</a> from supernovas and black holes, and heaps of <a href="https://neutrinos.fnal.gov/whats-a-neutrino/">neutrinos</a> from <a href="https://neutrinos.fnal.gov/sources/">many sources</a>. Look for more meteor showers in the New Year! The <a href="https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/">Quadrantids</a> will peak <a href="https://www.amsmeteors.org/calendar/">around January 3rd</a> with limited interference from moonlight.<br><br><strong>Tomorrow's picture:</strong> 2026 Launch Wrapped
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/
+**Date image released:** Thu, 31 Dec 2026 05:05:00 +0000
+**Title of the image:** A Year of Launches
+**Description for the image:** <strong>Explanation:</strong> Tonight there will be celebrations and <a href="https://science.nasa.gov/image-article/apod-2023-july-6-fireworks-vs-supermoon/">fireworks</a> shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or <a href="https://www.guinnessworldrecords.com/world-records/449560-most-firework-shells-launched-per-minute">more</a>. In contrast, today's <a href="https://www.instagram.com/p/Dg2xXXYR8tG/">featured image</a> presents a much slower display. How so? The fiery tracks in the sky shown here were caused by <a href="https://science.nasa.gov/image-article/apod-2026-june-15-triple-shockwave-from-sun-crossing-rocket/">rocket</a> launches on different days of the year, each one observed for about five minutes from a rooftop in <a href="https://en.wikipedia.org/wiki/Orlando,_Florida">Orlando</a>, <a href="https://en.wikipedia.org/wiki/Florida">Florida</a>, <a href="https://en.wikipedia.org/wiki/United_States">USA</a>. There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the <a href="https://stevenmadow.com/">photographer</a> had to create a <a href="https://launchpadwrapped.com/">clever setup</a> that protected the equipment from the <a href="https://science.nasa.gov/kids/earth/weather-and-climate/">weather</a> and automatically checked the launch schedule. The foreground view shows <a href="https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park">Lake Eola</a>, looking toward the <a href="https://en.wikipedia.org/wiki/Space_Coast">Space Coast</a> launch pads, a little over 80 km away. Many of these launches carried communications <a href="https://science.nasa.gov/image-article/apod-2026-april-27-comet-r3-panstarrs-behind-satellite-trails/https://science.nasa.gov/image-article/apod-2026-april-27-comet-r3-panstarrs-behind-satellite-trails/">satellites</a> into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a <a href="https://images.unsplash.com/photo-1599261621407-f858d1809602">happy New Year</a>!<br><br><strong>Tomorrow's picture:</strong> the southern sky
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,38 +49,39 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2026 Dec 30 1230 UTC
+:Issued: 2026 Dec 31 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Dec 29-Dec 31 2026 is 4.00 (below NOAA
-Scale levels).
+The greatest expected 3 hr Kp for Dec 31-Jan 02 2027 is 5.00 (NOAA Scale
+G1).
 
-NOAA Kp index breakdown Dec 30-Jan 01 2027
+NOAA Kp index breakdown Dec 31-Jan 02 2027
 
-             Dec 30       Dec 31       Jan 01
-00-03UT       2.00         1.67         2.33         
-03-06UT       3.67         1.33         2.67         
-06-09UT       4.00         1.33         2.67         
-09-12UT       1.67         1.33         2.33         
-12-15UT       4.67 (G1)    1.67         2.33         
-15-18UT       0.67         1.33         2.33         
-18-21UT       1.67         1.67         2.33         
-21-00UT       1.67         1.33         2.00         
+             Dec 31       Jan 01       Jan 02
+00-03UT       3.33         4.33         3.33         
+03-06UT       3.33         5.00 (G1)    2.67         
+06-09UT       2.33         4.33         2.33         
+09-12UT       3.67         3.67         1.67         
+12-15UT       2.33         2.33         2.33         
+15-18UT       2.33         2.33         2.33         
+18-21UT       2.33         2.00         2.00         
+21-00UT       4.00         2.33         2.00         
 
-Rationale: G1 (Minor) geomagnetic storms are expected on 29 Dec.
+Rationale: G1 (Minor) or greater geomagnetic storms are likely on 31 Dec
+- 01 Jan in response to CH HSS influences.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Dec 30-Jan 01 2027
+Solar Radiation Storm Forecast for Dec 31-Jan 02 2027
 
-              Dec 30  Dec 31  Jan 01
+              Dec 31  Jan 01  Jan 02
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -91,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Dec 30-Jan 01 2027
+Radio Blackout Forecast for Dec 31-Jan 02 2027
 
-              Dec 30        Dec 31        Jan 01
-R1-R2           15%           15%           15%
+              Dec 31        Jan 01        Jan 02
+R1-R2            5%            5%            5%
 R3 or greater    1%            1%            1%
 
-Rationale: There is a slight chance for R1 (Minor) or greater radio
-blackouts all three days.
+Rationale: No R1 (Minor) or greater radio blackouts are expected. No
+significant active region flare activity is forecast.
 
 ```
