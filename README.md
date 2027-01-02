@@ -1,11 +1,11 @@
 # Space Weather App
 ## Astronomical Picture of the Day
 ![Image](Astro_Images/image.jpg)
-**Date image released:** Fri, 01 Jan 2027 05:05:00 +0000
-**Title of the image:** An Atlas of the Southern Summer Sky
-**Description for the image:** <strong>Explanation:</strong> If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the <a href="https://science.nasa.gov/svs/milky-way-anatomy/">Milky Way</a> arches across the sky, mapping many of the <a href="https://www.timeanddate.com/geography/southern-northern-hemisphere.html">Southern Hemisphere</a>’s most iconic summer deep-sky objects, from the <a href="https://science.nasa.gov/image-article/apod-2026-march-2-the-dusty-surroundings-of-orion-and-the-pleiades/">Eridanus Loop</a> and <a href="https://science.nasa.gov/image-article/apod/apod-2026-july-28-barnards-loop-over-twin-volcanoes/">Barnard’s Loop</a> to the immense <a href="https://science.nasa.gov/image-article/apod-2022-november-29-the-gum-nebula-supernova-remnant/">Gum Nebula</a>, the <a href="https://science.nasa.gov/image-article/apod-2023-may-29-milky-way-over-a-turquoise-wonderland/">Carina Nebula</a>, and both <a href="https://science.nasa.gov/image-article/apod-2024-may-4-3-ats/">Magellanic Clouds</a>. This image was taken over the rocky coastline of <a href="https://en.wikipedia.org/wiki/Te_%C4%80rai">Te Arai</a>, in <a href="https://science.nasa.gov/earth/earth-observatory/new-zealand-3101/">New Zealand</a>, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the <a href="https://science.nasa.gov/image-article/apod-2025-june-11-25-brightest-stars-in-the-night-sky/">brightest star</a> in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6 <a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/">light-years</a> away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many "countries" in this "atlas" may be too far to <a href="https://images.unsplash.com/photo-1619468129361-605ebea04b44">visit</a>, but luckily they are not too far to observe, gracing the night sky with beauty. <br><br><strong>Tomorrow's picture:</strong> galaxies in space
-**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg
-**NASA APOD page:** https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/
+**Date image released:** Sat, 02 Jan 2027 05:05:00 +0000
+**Title of the image:** Galaxies in Space
+**Description for the image:** <strong>Explanation:</strong> The luminous band of starlight along the plane of our Milky Way <a href="http://science.nasa.gov/apod/?date=151107">galaxy extends beyond</a> the limb of planet Earth in this <a href="https://www.nasa.gov/blogs/spacestation/2025/03/05/crew-works-vein-scans-and-muscle-stimulation-prior-to-upcoming-departure/">space age snapshot</a> captured by astronaut Don Pettit. <a href="https://earthsky.org/todays-image/earth-and-the-milky-way-don-pettit-photo/">His camera</a>, with low light and long exposure settings, was pointed <a href="https://www.flickr.com/photos/nasa2explore/54342367145/in/album-72177720312887519/">out the window</a> of a Dragon crew spacecraft docked with the International Space Station on 2025, January 29. The orbital outpost was at an altitude of about 400 kilometers above the Pacific Ocean at the time. Motion blurs the Earth below, while the gorgeous view from low Earth orbit includes the Milky Way's prominent satellite galaxies, known as the Large and Small Magellanic Clouds, toward the upper left in the frame. Fans of <a href="https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/">southern skies</a> can also spot the Southern Cross. The <a href="https://science.nasa.gov/apod/?date=080707">four brightest stars</a> of the famous southern constellation Crux are near picture center, just beyond the edge of the bright horizon and shining through Earth's orange tinted atmospheric glow.<br><br><strong>Tomorrow's picture:</strong> <a href="///Users/jtbonnel/Desktop/apodT/ap270103.html">snowy night</a>
+**URL for this image:** https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg
+**NASA APOD page:** https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/
 
 ## X-Ray Flux
 The GOES X-ray plots shown here are used to track solar activity and solar flares. Large solar X-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms. SWPC sends out space weather alerts at the M5 (5x10^-5 Watts/mw) level. Some large flares are accompanied by strong radio bursts that may interfere with other radio frequencies and cause problems for satellite communication and radio navigation (GPS).
@@ -49,40 +49,39 @@ Scale | Description | Effect
 ## 3-day Forecast
 ```
 :Product: 3-Day Forecast
-:Issued: 2027 Jan 01 1230 UTC
+:Issued: 2027 Jan 02 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 A. NOAA Geomagnetic Activity Observation and Forecast
 
 The greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA
 Scale levels).
-The greatest expected 3 hr Kp for Jan 01-Jan 03 2027 is 4.67 (G1-Minor
-storm levels).
+The greatest expected 3 hr Kp for Jan 02-Jan 04 2027 is 3.67 (below NOAA
+Scale levels).
 
-NOAA Kp index breakdown Jan 01-Jan 03 2027
+NOAA Kp index breakdown Jan 02-Jan 04 2027
 
-             Jan 01       Jan 02       Jan 03
-00-03UT       2.67         3.33         2.00         
-03-06UT       2.67         2.67         2.67         
-06-09UT       2.67         2.67         2.67         
-09-12UT       2.00         1.67         2.00         
-12-15UT       2.33         2.33         2.00         
-15-18UT       2.67         1.67         1.67         
-18-21UT       3.67         1.67         1.67         
-21-00UT       4.67 (G1)    2.00         2.33         
+             Jan 02       Jan 03       Jan 04
+00-03UT       3.33         3.00         2.33         
+03-06UT       2.00         2.67         2.67         
+06-09UT       2.00         2.67         2.67         
+09-12UT       1.67         2.00         2.00         
+12-15UT       2.67         2.00         1.67         
+15-18UT       2.33         1.67         1.67         
+18-21UT       2.33         1.67         1.67         
+21-00UT       2.67         2.67         2.00         
 
-Rationale: An isolated period of G1 (Minor) geomagnetic storming is
-likely on 01 Jan due to continued negative polarity CH HSS influences,
-and the possible glancing blow arrival of the 29 Dec CME.
+Rationale: No G1 (Minor) or greater geomagnetic storms are expected. No
+significant transient or recurrent solar wind features are forecast.
 
 B. NOAA Solar Radiation Activity Observation and Forecast
 
 Solar radiation, as observed by NOAA GOES-18 over the past 24 hours, was
 below S-scale storm level thresholds.
 
-Solar Radiation Storm Forecast for Jan 01-Jan 03 2027
+Solar Radiation Storm Forecast for Jan 02-Jan 04 2027
 
-              Jan 01  Jan 02  Jan 03
+              Jan 02  Jan 03  Jan 04
 S1 or greater    1%      1%      1%
 
 Rationale: No S1 (Minor) or greater solar radiation storms are expected.
@@ -93,13 +92,13 @@ C. NOAA Radio Blackout Activity and Forecast
 
 No radio blackouts were observed over the past 24 hours.
 
-Radio Blackout Forecast for Jan 01-Jan 03 2027
+Radio Blackout Forecast for Jan 02-Jan 04 2027
 
-              Jan 01        Jan 02        Jan 03
-R1-R2            5%            5%            5%
+              Jan 02        Jan 03        Jan 04
+R1-R2           10%           10%           10%
 R3 or greater    1%            1%            1%
 
-Rationale: No R1 (Minor) or greater radio blackouts are expected. No
-significant active region flare activity is forecast.
+Rationale: There is a slight chance for R1-R2 (Minor-Moderate) radio
+blackouts over 02-04 Jan.
 
 ```
